@@ -5,7 +5,7 @@ const { name, sizes = '(min-width: 62rem) 33vw, (min-width: 40rem) 50vw, 100vw',
 const { img, alt, needed } = getPhoto(name);
 ---
 {img ? (
-  <Picture src={img} alt={alt} formats={['avif', 'webp']} widths={widths} sizes={sizes} class={cls}
+  <Picture src={img} alt={alt} formats={['avif', 'webp']} fallbackFormat="webp" widths={widths} sizes={sizes} class={cls}
     loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding={eager ? 'sync' : 'async'} />
 ) : (
   <div class:list={['ph', cls, ratio]} role="img" aria-label={`Photo needed: ${needed}`}>

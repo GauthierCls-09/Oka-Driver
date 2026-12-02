@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import WaButton from '../components/WaButton.astro';
+import { generalMessage } from '../lib/wa';
+---
+<Base title="About Oka | Balinese Driver and Storyteller from Amed" description="Meet Oka Prayoga, a Balinese private driver and guide from Amed, driving guests all over Bali since 2019. He loves explaining Balinese history and culture." ogPhoto="oka-coffee" current="/about/">
+  <section>
+    <div class="wrap two">
+      <div>
+        <p class="eyebrow">About Oka</p>
+        <h1>Hi, I'm Oka</h1>
+        <p class="lead">I am Balinese, from Amed in East Bali. I have been a private driver and guide since 2019.</p>
+        <p>I drive guests from Amed to anywhere in Bali. I guide tours around East Bali. I also drive you to activities all over the island.</p>
+        <p>What I love most is telling stories. The history of Bali, our culture, and how a ceremony works. When you see an offering on the street, I will tell you what it means.</p>
+        <p><span class="todo">[TODO: Oka's own story: family, village, why he became a driver, why he loves sharing Balinese culture. 3 to 5 short paragraphs in his words.]</span></p>
+        <WaButton text={generalMessage()} label="Say hi on WhatsApp" />
+      </div>
+      <div class="photo"><Photo name="oka-portrait" eager ratio="" /></div>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap"><h2>On the road with guests</h2>
+      <div class="gallery">
+        <div class="photo"><Photo name="oka-coffee" sizes="50vw" /></div>
+        <div class="photo"><Photo name="temple-sarong" sizes="50vw" /></div>
+        <div class="photo"><Photo name="guests-garden" sizes="50vw" /></div>
+        <div class="photo"><Photo name="tirta-gangga-cafe" sizes="50vw" /></div>
+      </div>
+      <p class="small" style="margin-top:.8rem"><span class="todo">[TODO: confirm guests agreed to have their photos on the website]</span></p>
+    </div>
+  </section>
+</Base>

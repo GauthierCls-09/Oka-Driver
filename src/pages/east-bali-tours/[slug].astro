@@ -1,0 +1,87 @@
+---
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import Price from '../../components/Price.astro';
+import TourBook from '../../components/TourBook.astro';
+import Practical from '../../components/Practical.astro';
+import site from '../../data/site.json';
+export function getStaticPaths() {
+  return site.tours.map((tour) => ({ params: { slug: tour.slug }, props: { tour } }));
+}
+const { tour } = Astro.props;
+const url = new URL(`/east-bali-tours/${tour.slug}/`, Astro.site).href;
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'TouristTrip', name: tour.name, url,
+  description: `${tour.short} Stops: ${tour.stops.map((s: any) => s.name).join(', ')}.`,
+  touristType: 'Private tour',
+  provider: { '@id': new URL('/#business', Astro.site).href },
+  itinerary: { '@type': 'ItemList', itemListElement: tour.stops.map((s: any, i: number) => ({ '@type': 'ListItem', position: i + 1, name: s.name })) },
+  ...(tour.price ? { offers: { '@type': 'Offer', price: tour.price, priceCurrency: 'IDR', url } } : {}),
+}];
+const stopNames = tour.stops.map((s: any) => s.name.replace(/ \(.*\)/, ''));
+const seoDesc = `${tour.name} from Amed: ${stopNames.join(', ')}. Private tour with Oka, a local Balinese guide. Book on WhatsApp.`;
+---
+<Base title={`${tour.name} from Amed | Oka, Local Guide`} description={seoDesc.length > 158 ? seoDesc.slice(0, 155).replace(/[,\s]+\S*$/, '') + '…' : seoDesc} ogPhoto={tour.photo in site.photos && (site.photos as any)[tour.photo].file ? tour.photo : 'hero'} jsonLd={ld} current="/east-bali-tours/">
+  <section>
+    <div class="wrap">
+      <p class="eyebrow"><a href="/east-bali-tours/">East Bali tours</a></p>
+      <h1>{tour.name} from Amed</h1>
+      <p class="lead">{tour.short}</p>
+      <div class="two" style="margin-top:1.5rem">
+        <div>
+          <div class="photo"><Photo name={tour.photo} eager sizes="(min-width: 48rem) 50vw, 100vw" /></div>
+        </div>
+        <div class="finder" style="max-width:none">
+          <p style="margin:0"><Price price={tour.price} /> {tour.price ? <small>per car</small> : null}</p>
+          <p>Duration: {tour.duration ?? <span class="todo">[TODO: duration]</span>}</p>
+          <TourBook tour={tour} />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap two">
+      <div>
+        <h2>Stops</h2>
+        <ol class="stops">
+          {tour.stops.map((s: any) => <li>{s.name}{s.choice ? <small style="color:var(--muted)"> (your choice)</small> : null}</li>)}
+        </ol>
+        {tour.choice && <p class="small">You choose one: <strong>{tour.choice.join(' or ')}</strong>. Pick it in the booking box and I will put it in your message.</p>}
+      </div>
+      <div>
+        <h2>Included</h2>
+        <ul class="ticks">{tour.included.map((i: string) => <li>{i}</li>)}</ul>
+        <h2 style="margin-top:1.4rem">Not included</h2>
+        {tour.notIncluded ? <ul class="ticks">{tour.notIncluded.map((i: string) => <li>{i}</li>)}</ul> : <p><span class="todo">[TODO: what is not included, e.g. entrance fees, food, tips]</span></p>}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <h2>What to wear and bring</h2>
+        <ul class="ticks">{tour.bring.map((i: string) => <li>{i}</li>)}</ul>
+        <p><span class="todo">[TODO: {tour.bringTodo}]</span></p>
+      </div>
+      <div><h2>Practical info</h2><Practical /></div>
+    </div>
+  </section>
+
+  {tour.gallery.length > 0 && (
+    <section class="alt">
+      <div class="wrap">
+        <h2>Photos</h2>
+        <div class="gallery">{tour.gallery.map((g: string) => <div class="photo"><Photo name={g} sizes="(min-width: 62rem) 33vw, 50vw" widths={[320, 480, 640, 960]} /></div>)}</div>
+      </div>
+    </section>
+  )}
+
+  <section>
+    <div class="wrap" style="max-width:34rem">
+      <h2>Ready? Book {tour.name}</h2>
+      <TourBook tour={tour} idSuffix="-b" />
+    </div>
+  </section>
+</Base>
