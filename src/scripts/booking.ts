@@ -96,6 +96,8 @@ document.querySelectorAll<HTMLFormElement>('[data-booking-form]').forEach((form)
     });
     const url = waLink(text);
     (form as HTMLFormElement).dataset.lastUrl = url;
-    window.open(url, '_blank', 'noopener') || (window.location.href = url);
+    const a = document.createElement('a');
+    a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
   });
 });
