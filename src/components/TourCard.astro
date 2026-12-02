@@ -1,0 +1,15 @@
+---
+import Photo from './Photo.astro';
+import Price from './Price.astro';
+const { tour, eager = false } = Astro.props;
+---
+<article class="card">
+  <Photo name={tour.photo} eager={eager} />
+  <div class="body">
+    <h3><a href={`/east-bali-tours/${tour.slug}/`}>{tour.name}</a></h3>
+    <p>{tour.short}</p>
+    <p class="small" style="color:var(--muted)">{tour.stops.length} stops · {tour.duration ?? <span class="todo">[TODO: duration]</span>}</p>
+    <div class="push"><Price price={tour.price} /><br />
+      <a class="btn btn-line" style="margin-top:.5rem" href={`/east-bali-tours/${tour.slug}/`}>See the tour</a></div>
+  </div>
+</article>
