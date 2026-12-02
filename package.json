@@ -2,6 +2,7 @@
   "name": "amed-driver",
   "type": "module",
   "version": "1.0.0",
+  "engines": { "node": ">=20" },
   "private": true,
   "scripts": {
     "dev": "astro dev",

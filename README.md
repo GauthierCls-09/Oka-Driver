@@ -32,12 +32,15 @@ Stories of Bali are Markdown files in `src/content/stories/`. Each fact has a `<
 
 Grey boxes labelled "PHOTO NEEDED" show where a photo is missing.
 
-## Deploy to Cloudflare Pages
-1. Push this folder to a GitHub repo.
-2. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git.
-3. Build command: `npm run build`. Output directory: `dist`. Node version: 22 (variable `NODE_VERSION=22`).
-4. Add the environment variable `SITE_URL` with the real domain (for example `https://your-domain.com`). It sets canonical URLs, sitemap, robots.txt and Open Graph images.
-5. Add your custom domain in Cloudflare Pages.
+## Deploy to Vercel (from GitHub)
+1. Push this folder to a GitHub repository.
+2. Go to vercel.com, sign in with GitHub, click **Add New → Project**, and import the repository.
+3. Vercel detects Astro automatically. Keep the defaults: build command `npm run build`, output directory `dist`.
+4. (Recommended) Under **Settings → Environment Variables**, add `SITE_URL` with your real domain (for example `https://your-domain.com`). It sets canonical URLs, the sitemap, robots.txt and Open Graph images. Without it, the `*.vercel.app` production address is used.
+5. Click **Deploy**. Every `git push` to `main` then publishes a new version, and every branch gets its own preview link.
+6. Add your own domain under **Settings → Domains**.
+
+Cloudflare Pages also works: build command `npm run build`, output directory `dist`, Node 22.
 
 ## Add French or German later
 Astro i18n is enabled (`astro.config.mjs`). Copy `src/data/site.json` to `src/data/site.fr.json`, translate it, and create `src/pages/fr/` with the same pages reading the French file. The UI texts and WhatsApp message templates are in `src/lib/wa.ts` and the components. Move them into the data file per language when you add a language.
