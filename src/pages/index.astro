@@ -8,7 +8,6 @@ import Reviews from '../components/Reviews.astro';
 import Faq from '../components/Faq.astro';
 import MapCard from '../components/MapCard.astro';
 import BookingForm from '../components/BookingForm.astro';
-import Flower from '../components/Flower.astro';
 import site from '../data/site.json';
 import { generalMessage } from '../lib/wa';
 const featured = ['snorkeling-tour', 'amlapura-tour', 'mother-temple-tour'].map((s) => site.tours.find((t) => t.slug === s)!);
@@ -16,60 +15,71 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
 ---
 <Base title="Amed Private Driver & Transfers | Oka, English-Speaking Guide" description="Private driver in Amed, East Bali. See transfer prices from Amed to the airport, Ubud and more, then book on WhatsApp. East Bali tours and day trips with Oka, a local Balinese storyteller." ogPhoto="hero" current="/">
   <section class="hero" aria-labelledby="hero-h">
-    <Photo name="hero" class="hero-img" eager sizes="(min-width: 48rem) 50vw, 100vw" widths={[480, 768, 1024, 1400]} />
-    <div class="hero-copy">
-      <p class="eyebrow" style="color:var(--marigold)">Private driver · Amed, East Bali</p>
-      <h1 id="hero-h">From Amed to anywhere in Bali, with a local who tells the story.</h1>
-      <p>Hi, I'm Oka. I drive you in comfort, and I explain what you see: the history, the culture, how a ceremony works.</p>
-      <div class="actions">
-        <WaButton text={generalMessage()} label="Chat on WhatsApp" />
-        <a class="btn btn-line" href="#prices">See transfer prices</a>
+    <Photo name="hero" class="hero-bg" eager sizes="100vw" widths={[480, 768, 1024, 1400, 1600]} />
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Amed, East Bali · Private driver</p>
+        <h1 id="hero-h">Welcome! I'm Oka. Let me show you Bali.</h1>
+        <p class="sub">A friendly local driver from Amed. I take you anywhere in Bali, and I tell you the stories behind what you see.</p>
+        <div class="actions">
+          <WaButton text={generalMessage()} label="Chat with me on WhatsApp" />
+          <a class="btn btn-line" href="/east-bali-tours/">See East Bali tours</a>
+        </div>
+        <ul class="chips" aria-label="Highlights"><li>Local Balinese</li><li>English-speaking</li><li>Since 2019</li></ul>
       </div>
     </div>
   </section>
+  <div class="wrap finder-pull only-lg"><PriceFinder id="hero" wide /></div>
+
   <div class="trust"><div class="wrap"><ul aria-label="Why guests choose me">{site.trust.map((t) => <li>{t}</li>)}</ul></div></div>
 
-  <section id="prices" aria-labelledby="finder-home-h">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">Transfer price finder</p>
-        <h2 id="finder-home-h" style="margin-bottom:.4rem">Know the price in two taps</h2>
-        <p class="lead">One price per car, not per person. Fuel, parking and tolls are included. Same price in both directions.</p>
-        <p><a href="/transfers/">See the full price list</a></p>
-      </div>
-      <PriceFinder id="home" />
+  <section class="only-sm" id="prices" aria-label="Transfer price finder" style="padding-block:2rem 0">
+    <div class="wrap"><PriceFinder id="home" /></div>
+  </section>
+
+  <section aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="head"><p class="eyebrow">Easy booking</p><h2 id="how-h">Book in three simple steps</h2>
+        <p class="lead">No account, no payment on this website. Just a chat with me.</p></div>
+      <ol class="steps">
+        <li><strong>Pick your ride</strong><span>Find your price in the finder, or choose a tour.</span></li>
+        <li><strong>Tap WhatsApp</strong><span>Your message is already written. Add your date and hotel.</span></li>
+        <li><strong>I confirm with you</strong><span>We agree the details together, and I pick you up.</span></li>
+      </ol>
     </div>
   </section>
 
   <section class="alt" aria-labelledby="tours-h">
     <div class="wrap">
-      <Flower />
-      <p class="eyebrow">East Bali tours from Amed</p>
-      <h2 id="tours-h">Tours with stories on the way</h2>
-      <div class="grid c3">{featured.map((t, i) => <TourCard tour={t} />)}</div>
-      <p style="margin-top:1.5rem"><a class="btn btn-line" href="/east-bali-tours/">All 5 tours</a></p>
+      <div class="head"><p class="eyebrow">East Bali tours from Amed</p><h2 id="tours-h">Tours with stories on the way</h2>
+        <p class="lead">Temples, water palaces, rice terraces and reefs, with a local who loves to explain.</p></div>
+      <div class="grid c3">{featured.map((t) => <TourCard tour={t} />)}</div>
+      <p style="margin-top:2rem"><a class="btn btn-line" href="/east-bali-tours/">See all 5 tours</a></p>
     </div>
   </section>
 
-  <section aria-labelledby="act-h">
-    <div class="wrap">
-      <p class="eyebrow">Activities across Bali</p>
-      <h2 id="act-h">I drive you there</h2>
-      <p class="lead">Volcano sunrises, temples, waterfalls, rafting and more. Price: ask me.</p>
-      <ul class="ticks" style="columns:1;margin:1rem 0 1.5rem">{teaser.map((a) => <li>{a.name}</li>)}</ul>
-      <a class="btn btn-line" href="/activities/">See all activities</a>
-    </div>
-  </section>
-
-  <section class="alt" aria-labelledby="about-h">
+  <section aria-labelledby="about-h">
     <div class="wrap two">
-      <div class="photo"><Photo name="oka-coffee" ratio="" /></div>
+      <div class="photo"><Photo name="oka-coffee" /></div>
       <div>
-        <p class="eyebrow">About Oka</p>
+        <p class="eyebrow">Meet your driver</p>
         <h2 id="about-h">A driver who loves to explain</h2>
-        <p>I am Balinese, from Amed, and I have been driving guests since 2019. I like it when you ask "why?" Why this offering? Why this temple gate? I will tell you the story.</p>
+        <p class="lead" style="margin-bottom:1rem">I am Balinese, from Amed, and I have been driving guests since 2019.</p>
+        <p>I like it when you ask "why?" Why this offering? Why this temple gate? I will tell you the story.</p>
         <a class="btn btn-line" href="/about/">Read my story</a>
       </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="act-h">
+    <div class="wrap two">
+      <div>
+        <p class="eyebrow">Activities across Bali</p>
+        <h2 id="act-h">Want to go further? I drive you there.</h2>
+        <p class="lead">Volcano sunrises, temples, waterfalls, rafting and more. Price: ask me.</p>
+        <a class="btn btn-line" href="/activities/">See all activities</a>
+      </div>
+      <ul class="ticks">{teaser.map((a) => <li>{a.name}</li>)}</ul>
     </div>
   </section>
 
@@ -77,8 +87,7 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
 
   <section aria-labelledby="faq-h">
     <div class="wrap prose">
-      <p class="eyebrow">FAQ</p>
-      <h2 id="faq-h">Quick answers</h2>
+      <p class="eyebrow">FAQ</p><h2 id="faq-h">Quick answers</h2>
       <Faq limit={6} />
       <p><a href="/contact/">More questions and answers</a></p>
     </div>
@@ -86,12 +95,11 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
 
   <section class="alt" id="contact" aria-labelledby="contact-h">
     <div class="wrap">
-      <p class="eyebrow">Contact</p>
-      <h2 id="contact-h">Tell me where and when</h2>
-      <div class="two">
-        <BookingForm />
-        <div><MapCard /></div>
+      <div class="cta-band" style="margin-bottom:2.5rem">
+        <div><h2 id="contact-h">Ready to go? Say hi on WhatsApp.</h2><p>{site.business.whatsappDisplay} · I answer questions about prices, dates and places.</p></div>
+        <WaButton text={generalMessage()} label="Chat on WhatsApp" />
       </div>
+      <div class="two" style="align-items:start"><BookingForm /><MapCard /></div>
     </div>
   </section>
 </Base>

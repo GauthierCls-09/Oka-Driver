@@ -2,9 +2,9 @@
 import site from '../data/site.json';
 import WaIcon from './WaIcon.astro';
 import { formatIDR, waLink, transferMessage } from '../lib/wa';
-const { id = 'finder', heading = 'Where are you going?' } = Astro.props;
+const { id = 'finder', heading = 'Where are you going?', wide = false } = Astro.props;
 ---
-<div class="finder" data-finder>
+<div class:list={['finder', { wide }]} data-finder>
   <h2 id={`${id}-h`}>{heading}</h2>
   <div class="dir" role="radiogroup" aria-label="Direction">
     <label><input type="radio" name={`${id}-dir`} value="from" checked /><span>From Amed</span></label>
@@ -25,7 +25,7 @@ const { id = 'finder', heading = 'Where are you going?' } = Astro.props;
   <div class="result" aria-live="polite" data-result>
     <small>Pick a destination to see the price per car.</small>
   </div>
-  <a class="btn btn-wa btn-block" href={waLink(transferMessage({}))} data-wa data-finder-btn><WaIcon />Book this transfer</a>
+  <a class:list={['btn btn-wa', { 'btn-block': !wide }]} href={waLink(transferMessage({}))} data-wa data-finder-btn><WaIcon />Book this transfer</a>
   <p class="small" style="margin:.8rem 0 0">Per car (max 4 people). Fuel, parking and tolls included. Same price both ways.</p>
   <noscript><p class="small"><a href="/transfers/#prices">See the full price list</a>.</p></noscript>
 </div>

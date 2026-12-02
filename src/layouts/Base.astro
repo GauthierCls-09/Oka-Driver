@@ -32,7 +32,7 @@ const nav = [
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#15181b" />
+  <meta name="theme-color" content="#071f33" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -43,13 +43,14 @@ const nav = [
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="/" aria-label="Oka, Amed private driver and guide: home">
-        <svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true" fill="#f0a81c"><g transform="translate(24 24)"><ellipse rx="6" ry="13" cy="-11"/><ellipse rx="6" ry="13" cy="-11" transform="rotate(72)"/><ellipse rx="6" ry="13" cy="-11" transform="rotate(144)"/><ellipse rx="6" ry="13" cy="-11" transform="rotate(216)"/><ellipse rx="6" ry="13" cy="-11" transform="rotate(288)"/></g></svg>
-        Oka · Amed
+        <span class="mark"><svg width="24" height="24" viewBox="0 0 48 48" aria-hidden="true" fill="#ffb627"><g transform="translate(24 24)"><ellipse rx="6" ry="13" cy="-11"/><ellipse rx="6" ry="13" cy="-11" transform="rotate(72)"/><ellipse rx="6" ry="13" cy="-11" transform="rotate(144)"/><ellipse rx="6" ry="13" cy="-11" transform="rotate(216)"/><ellipse rx="6" ry="13" cy="-11" transform="rotate(288)"/></g></svg></span>
+        <span>Oka<small>Amed private driver</small></span>
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Main">
         <ul>{nav.map(([href, label]) => <li><a href={href} aria-current={current === href ? 'page' : undefined}>{label}</a></li>)}</ul>
       </nav>
+      <WaButton class="header-cta small-btn" text={generalMessage()} label="WhatsApp me" />
     </div>
   </header>
   <main id="main"><slot /></main>
