@@ -2,7 +2,9 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 // TODO: set your real domain with SITE_URL when building (e.g. SITE_URL=https://oka-amed.com npm run build)
-const site = process.env.SITE_URL || 'https://example.com';
+// On Vercel, the production domain is picked up automatically if SITE_URL is not set.
+const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : null;
+const site = process.env.SITE_URL || vercel || 'https://example.com';
 
 export default defineConfig({
   site,
