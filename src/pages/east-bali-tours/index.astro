@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import TourCard from '../../components/TourCard.astro';
+import Practical from '../../components/Practical.astro';
+import site from '../../data/site.json';
+---
+<Base title="East Bali Tours from Amed | Lempuyang, Tirta Gangga, Besakih" description="Five private tours from Amed: snorkeling at Jemeluk, Amlapura, Ujung Water Palace, White Sand Beach and the Besakih Mother Temple tour. Local Balinese guide." ogPhoto="tirta-gangga-cafe" current="/east-bali-tours/">
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">East Bali tours from Amed</p>
+      <h1>Five tours, one local guide</h1>
+      <p class="lead">I pick you up in Amed, drive you, and explain what you see. Tours with a temple let you choose: Lempuyang Temple or Lahangan Sweet. Prices: ask me on WhatsApp.</p>
+      <div class="grid c3" style="margin-top:1.5rem">{site.tours.map((t, i) => <TourCard tour={t} eager={i === 0} />)}</div>
+    </div>
+  </section>
+  <section class="alt"><div class="wrap prose"><h2>Good to know</h2><Practical /></div></section>
+</Base>

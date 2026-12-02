@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+const mods = import.meta.glob('../../content/stories/*.md', { eager: true }) as Record<string, any>;
+const stories = Object.entries(mods).map(([p, m]) => ({ slug: p.split('/').pop()!.replace('.md', ''), ...m.frontmatter }));
+---
+<Base title="Stories of Bali | Balinese Culture, Temples and Ceremonies" description="Short stories by Oka about East Bali history, Balinese Hindu culture, how a ceremony works and temple etiquette." ogPhoto="temple-sarong" current="/stories/">
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Stories of Bali</p>
+      <h1>Stories I tell on the road</h1>
+      <p class="lead">Short reads about Balinese history, culture and ceremonies.</p>
+      <p class="todo-box">DRAFTS: Oka must check every fact before these stories are published. [TODO: Oka to verify]</p>
+      <div class="grid c2" style="margin-top:1.5rem">
+        {stories.map((s) => (
+          <article class="card"><div class="body"><h2 style="font-size:1.35rem"><a href={`/stories/${s.slug}/`}>{s.title}</a></h2><p>{s.description}</p>
+            <div class="push"><a class="btn btn-line" href={`/stories/${s.slug}/`}>Read</a></div></div></article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

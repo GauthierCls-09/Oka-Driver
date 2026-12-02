@@ -1,0 +1,19 @@
+---
+import site from '../data/site.json';
+---
+<section id="reviews" class="alt" aria-labelledby="reviews-h">
+  <div class="wrap">
+    <p class="eyebrow">Real reviews</p>
+    <h2 id="reviews-h">What guests say</h2>
+    {site.reviews.length === 0 ? (
+      <div class="todo-box">[TODO: real reviews with source links (Google / TripAdvisor)] — {site.reviewsTodo}</div>
+    ) : (
+      <div class="grid c2">
+        {site.reviews.map((r: any) => (
+          <figure style="margin:0"><blockquote><p>{r.text}</p></blockquote>
+            <figcaption class="small" style="margin-top:.4rem">{r.author}{r.date ? `, ${r.date}` : ''} · <a href={r.url} rel="noopener">{r.source}</a></figcaption></figure>
+        ))}
+      </div>
+    )}
+  </div>
+</section>

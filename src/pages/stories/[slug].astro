@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import WaButton from '../../components/WaButton.astro';
+import { generalMessage } from '../../lib/wa';
+export async function getStaticPaths() {
+  const mods = import.meta.glob('../../content/stories/*.md', { eager: true }) as Record<string, any>;
+  return Object.entries(mods).map(([p, m]) => ({ params: { slug: p.split('/').pop()!.replace('.md', '') }, props: { fm: m.frontmatter, Content: m.Content } }));
+}
+const { fm, Content } = Astro.props;
+const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: fm.title, description: fm.description, author: { '@type': 'Person', name: 'Oka Prayoga' }, inLanguage: 'en' }];
+---
+<Base title={`${fm.title} | Stories of Bali`} description={fm.description} ogPhoto={fm.photo} jsonLd={ld} current="/stories/">
+  <section>
+    <div class="wrap prose">
+      <p class="eyebrow"><a href="/stories/">Stories of Bali</a></p>
+      <h1>{fm.title}</h1>
+      <p class="todo-box">DRAFT: facts not yet checked by Oka. [TODO: Oka to verify]</p>
+      <div class="photo" style="margin:1.2rem 0"><Photo name={fm.photo} eager sizes="(min-width: 42rem) 42rem, 100vw" /></div>
+      <Content />
+      <p style="margin-top:2rem"><WaButton text={generalMessage()} label="Ask me on WhatsApp" /></p>
+    </div>
+  </section>
+</Base>

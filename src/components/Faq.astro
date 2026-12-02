@@ -1,0 +1,13 @@
+---
+import site from '../data/site.json';
+const { limit = 99 } = Astro.props;
+const items = site.faq.slice(0, limit);
+---
+<div>
+  {items.map((f) => (
+    <details>
+      <summary>{f.q}</summary>
+      <p>{f.a.includes('[TODO') ? <><span class="todo">{f.a}</span></> : f.a}</p>
+    </details>
+  ))}
+</div>
