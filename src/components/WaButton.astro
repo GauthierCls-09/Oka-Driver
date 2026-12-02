@@ -1,0 +1,6 @@
+---
+import WaIcon from './WaIcon.astro';
+import { waLink } from '../lib/wa';
+const { text, label = 'Book on WhatsApp', block = false, class: cls = '', id } = Astro.props;
+---
+<a class:list={['btn btn-wa', { 'btn-block': block }, cls]} href={waLink(text)} id={id} rel="noopener" data-wa><WaIcon />{label}</a>

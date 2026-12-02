@@ -1,0 +1,5 @@
+---
+import { formatIDR } from '../lib/wa';
+const { price } = Astro.props;
+---
+{price ? <span class="price">{formatIDR(price)}</span> : <span class="price ask">Ask me for the price</span>}

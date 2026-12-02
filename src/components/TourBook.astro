@@ -1,0 +1,20 @@
+---
+import { waLink, tourMessage } from '../lib/wa';
+import WaIcon from './WaIcon.astro';
+const { tour, idSuffix = '' } = Astro.props;
+const choice: string[] | null = tour.choice;
+const label = 'Lempuyang Temple or Lahangan Sweet';
+const uid = `${tour.slug}${idSuffix}`;
+---
+<div data-tour-book data-name={tour.name} data-choice-label={choice ? label : ''}>
+  {choice && (
+    <fieldset aria-describedby={`${uid}-msg`}>
+      <legend>Your choice for this tour</legend>
+      {choice.map((c) => (
+        <label><input type="radio" name={`${uid}-pick`} value={c} /> {c}</label>
+      ))}
+      <p id={`${uid}-msg`} class="pick-msg" role="alert" hidden>Please pick one, then tap the button.</p>
+    </fieldset>
+  )}
+  <a class="btn btn-wa btn-block" href={waLink(tourMessage(tour.name, choice ? label : null))} data-wa data-tour-btn><WaIcon />Book on WhatsApp</a>
+</div>

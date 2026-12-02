@@ -1,0 +1,14 @@
+---
+import { Picture } from 'astro:assets';
+import { getPhoto } from '../lib/photos';
+const { name, sizes = '(min-width: 62rem) 33vw, (min-width: 40rem) 50vw, 100vw', widths = [400, 640, 960, 1280], eager = false, class: cls = '', ratio = '' } = Astro.props;
+const { img, alt, needed } = getPhoto(name);
+---
+{img ? (
+  <Picture src={img} alt={alt} formats={['avif', 'webp']} widths={widths} sizes={sizes} class={cls}
+    loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding={eager ? 'sync' : 'async'} />
+) : (
+  <div class:list={['ph', cls, ratio]} role="img" aria-label={`Photo needed: ${needed}`}>
+    <span><strong>PHOTO NEEDED</strong><br />{needed}</span>
+  </div>
+)}

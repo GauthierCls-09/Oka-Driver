@@ -1,0 +1,41 @@
+---
+import site from '../data/site.json';
+import { formatIDR } from '../lib/wa';
+import WaIcon from './WaIcon.astro';
+const label = 'Lempuyang Temple or Lahangan Sweet';
+---
+<form class="finder" data-booking-form novalidate style="max-width:none">
+  <h2>Book in one message</h2>
+  <p>Fill this in. I turn it into a WhatsApp message. Nothing is stored on this website.</p>
+  <div class="form-grid cols">
+    <div><label for="bf-name">Your name</label><input id="bf-name" name="name" autocomplete="name" required /></div>
+    <div>
+      <label for="bf-service">Service</label>
+      <select id="bf-service" name="service" required>
+        <option value="">Choose a service…</option>
+        <optgroup label="Transfers from Amed">
+          {site.transfers.map((t) => <option value={`Transfer from Amed to ${t.name} (${formatIDR(t.price)})`}>{t.name} · {formatIDR(t.price)}</option>)}
+          <option value="Transfer to another destination (please tell me the price)">Other destination — ask me</option>
+        </optgroup>
+        <optgroup label="East Bali tours">
+          {site.tours.map((t) => <option value={t.name} data-choice-label={t.choice ? label : ''} data-choices={t.choice ? t.choice.join('|') : ''}>{t.name}</option>)}
+        </optgroup>
+        {site.activityThemes.map((th) => (
+          <optgroup label={`Activities: ${th.name}`}>{th.items.map((a) => <option value={a.name}>{a.name}</option>)}</optgroup>
+        ))}
+        <option value="Something else (I will explain)">Something else</option>
+      </select>
+    </div>
+    <div class="full" data-choice-wrap hidden>
+      <label for="bf-choice" data-choice-label>Your choice</label>
+      <select id="bf-choice" name="choice"></select>
+    </div>
+    <div><label for="bf-date">Date</label><input id="bf-date" name="date" type="date" /></div>
+    <div><label for="bf-people">Number of people</label><input id="bf-people" name="people" type="number" min="1" max="20" inputmode="numeric" /></div>
+    <div class="full"><label for="bf-pickup">Pickup hotel or area</label><input id="bf-pickup" name="pickup" autocomplete="off" /></div>
+    <div class="full"><label for="bf-notes">Notes (luggage, time, questions…)</label><textarea id="bf-notes" name="notes"></textarea></div>
+  </div>
+  <p class="pick-msg" role="alert" data-form-err hidden>Please choose a service so I know what you want.</p>
+  <button class="btn btn-wa btn-block" type="submit"><WaIcon />Send on WhatsApp</button>
+  <noscript><p class="small">This form needs JavaScript. Or just tap the WhatsApp button on any page.</p></noscript>
+</form>
