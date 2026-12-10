@@ -25,6 +25,9 @@ Everything lives in **`src/data/site.json`**:
 
 Stories of Bali are Markdown files in `src/content/stories/`. Each fact has a `<!-- TODO: Oka to verify -->` comment. Remove it only after Oka checks the fact, and remove the DRAFT banner in `src/pages/stories/[slug].astro`.
 
+## Map
+The tours pages show a map (Leaflet, self-hosted in `public/vendor/leaflet/`, loaded only when the map comes into view). Pins and routes come from `map.places` and each tour's `stops[].places` in `site.json`. To fix a pin, edit its `lat` / `lng` and set `"approx": false`. Tiles are from OpenStreetMap (see TODO.md).
+
 ## Change photos
 1. Put the image (JPG/PNG/WebP, large is fine) in `src/assets/photos/`.
 2. In `src/data/site.json`, `photos`, set `"file": "your-file.jpg"` and an `"alt"` text for that key. Remove `"needed"`.

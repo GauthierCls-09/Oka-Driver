@@ -4,6 +4,7 @@ import Photo from '../../components/Photo.astro';
 import Price from '../../components/Price.astro';
 import TourBook from '../../components/TourBook.astro';
 import Practical from '../../components/Practical.astro';
+import TourMap from '../../components/TourMap.astro';
 import site from '../../data/site.json';
 export function getStaticPaths() {
   return site.tours.map((tour) => ({ params: { slug: tour.slug }, props: { tour } }));
@@ -21,7 +22,7 @@ const ld = [{
 const stopNames = tour.stops.map((s: any) => s.name.replace(/ \(.*\)/, ''));
 const seoDesc = `${tour.name} from Amed: ${stopNames.join(', ')}. Private tour with Oka, a local Balinese guide. Book on WhatsApp.`;
 ---
-<Base title={`${tour.name} from Amed | Oka, Local Guide`} description={seoDesc.length > 158 ? seoDesc.slice(0, 155).replace(/[,\s]+\S*$/, '') + '…' : seoDesc} ogPhoto={tour.photo in site.photos && (site.photos as any)[tour.photo].file ? tour.photo : 'hero'} jsonLd={ld} current="/east-bali-tours/">
+<Base title={`${tour.name} from Amed | Oka, Local Guide`} description={seoDesc.length > 158 ? seoDesc.slice(0, 155).replace(/[,\s]+\S*$/, '') + '…' : seoDesc} ogPhoto={tour.photo in site.photos && (site.photos as any)[tour.photo].file ? tour.photo : 'hero'} jsonLd={ld} current="/east-bali-tours/" map>
   <section>
     <div class="wrap">
       <p class="eyebrow"><a href="/east-bali-tours/">East Bali tours</a></p>
@@ -69,6 +70,14 @@ const seoDesc = `${tour.name} from Amed: ${stopNames.join(', ')}. Private tour w
     </div>
   </section>
 
+  <section>
+    <div class="wrap">
+      <h2>Where we go</h2>
+      <p class="lead" style="margin-bottom:1.2rem">Your route starts in Amed. Tap a pin to see the name.</p>
+      <TourMap mode="detail" tour={tour} class="detail" />
+    </div>
+  </section>
+
   {tour.gallery.length > 0 && (
     <section class="alt">
       <div class="wrap">
@@ -84,4 +93,5 @@ const seoDesc = `${tour.name} from Amed: ${stopNames.join(', ')}. Private tour w
       <TourBook tour={tour} idSuffix="-b" />
     </div>
   </section>
+  <script>import '../../scripts/map.ts';</script>
 </Base>

@@ -14,29 +14,98 @@
     "siteUrlTodo": "Set the real domain in astro.config.mjs (SITE_URL)."
   },
   "photos": {
-    "hero": { "file": "temple-stage-guests.jpg", "alt": "Oka sitting with two smiling guests in front of a carved Balinese temple stage" },
-    "oka-coffee": { "file": "coffee-tasting-oka.jpg", "alt": "Oka laughing with a guest over a Balinese coffee and tea tasting" },
-    "tirta-gangga-cafe": { "file": "tirta-gangga-cafe-group.jpg", "alt": "Oka with a family of guests at the café in the Tirta Gangga water garden" },
-    "guests-garden": { "file": "guests-garden-rain-portrait.jpg", "alt": "Oka standing between two smiling guests in a green garden in the rain" },
-    "temple-sarong": { "file": "temple-bale-guests-sarong.jpg", "alt": "Oka and two guests sitting in a temple pavilion, with other visitors wearing sarongs" },
-    "oka-portrait": { "file": null, "needed": "Clean portrait of Oka alone, smiling, good light, vertical or square, at least 1200 px" },
-    "amed-coast": { "file": null, "needed": "Amed coast: fishing boats on black sand with Mount Agung behind" },
-    "car": { "file": null, "needed": "Oka's car: exterior and inside (seats, luggage space)" },
-    "snorkel-jemeluk": { "file": null, "needed": "Jemeluk Underwater Temple: snorkelers or the statues underwater" },
-    "snorkel-lipah": { "file": null, "needed": "Lipah Coral Garden: coral and fish" },
-    "shipwreck": { "file": null, "needed": "Japanese Shipwreck at Banyuning" },
-    "berina-terraces": { "file": null, "needed": "Berina Rice Terrace, green and wide" },
-    "lempuyang": { "file": null, "needed": "Lempuyang Temple: the Gates of Heaven with Mount Agung" },
-    "lahangan-sweet": { "file": null, "needed": "Lahangan Sweet at sunrise or sunset" },
-    "lontar-museum": { "file": null, "needed": "Museum Pustaka Lontar: lontar palm-leaf books" },
-    "maha-gangga": { "file": null, "needed": "Maha Gangga Valley" },
-    "tirta-gangga": { "file": null, "needed": "Tirta Gangga water palace: pools and stepping stones" },
-    "incense": { "file": null, "needed": "Incense-making workshop: hands rolling incense" },
-    "ujung": { "file": null, "needed": "Ujung Water Palace (Taman Ujung), wide view" },
-    "virgin-beach": { "file": null, "needed": "Virgin Beach: white sand and blue water" },
-    "bebandem": { "file": null, "needed": "Bebandem rice terraces" },
-    "besakih": { "file": null, "needed": "Besakih Mother Temple with its tiered shrines" },
-    "activities": { "file": null, "needed": "One photo per activity (see list in TODO.md)" }
+    "hero": {
+      "file": "temple-stage-guests.jpg",
+      "alt": "Oka sitting with two smiling guests in front of a carved Balinese temple stage"
+    },
+    "oka-coffee": {
+      "file": "coffee-tasting-oka.jpg",
+      "alt": "Oka laughing with a guest over a Balinese coffee and tea tasting"
+    },
+    "tirta-gangga-cafe": {
+      "file": "tirta-gangga-cafe-group.jpg",
+      "alt": "Oka with a family of guests at the café in the Tirta Gangga water garden"
+    },
+    "guests-garden": {
+      "file": "guests-garden-rain-portrait.jpg",
+      "alt": "Oka standing between two smiling guests in a green garden in the rain"
+    },
+    "temple-sarong": {
+      "file": "temple-bale-guests-sarong.jpg",
+      "alt": "Oka and two guests sitting in a temple pavilion, with other visitors wearing sarongs"
+    },
+    "oka-portrait": {
+      "file": null,
+      "needed": "Clean portrait of Oka alone, smiling, good light, vertical or square, at least 1200 px"
+    },
+    "amed-coast": {
+      "file": null,
+      "needed": "Amed coast: fishing boats on black sand with Mount Agung behind"
+    },
+    "car": {
+      "file": null,
+      "needed": "Oka's car: exterior and inside (seats, luggage space)"
+    },
+    "snorkel-jemeluk": {
+      "file": null,
+      "needed": "Jemeluk Underwater Temple: snorkelers or the statues underwater"
+    },
+    "snorkel-lipah": {
+      "file": null,
+      "needed": "Lipah Coral Garden: coral and fish"
+    },
+    "shipwreck": {
+      "file": null,
+      "needed": "Japanese Shipwreck at Banyuning"
+    },
+    "berina-terraces": {
+      "file": null,
+      "needed": "Berina Rice Terrace, green and wide"
+    },
+    "lempuyang": {
+      "file": null,
+      "needed": "Lempuyang Temple: the Gates of Heaven with Mount Agung"
+    },
+    "lahangan-sweet": {
+      "file": null,
+      "needed": "Lahangan Sweet at sunrise or sunset"
+    },
+    "lontar-museum": {
+      "file": null,
+      "needed": "Museum Pustaka Lontar: lontar palm-leaf books"
+    },
+    "maha-gangga": {
+      "file": null,
+      "needed": "Maha Gangga Valley"
+    },
+    "tirta-gangga": {
+      "file": null,
+      "needed": "Tirta Gangga water palace: pools and stepping stones"
+    },
+    "incense": {
+      "file": null,
+      "needed": "Incense-making workshop: hands rolling incense"
+    },
+    "ujung": {
+      "file": null,
+      "needed": "Ujung Water Palace (Taman Ujung), wide view"
+    },
+    "virgin-beach": {
+      "file": null,
+      "needed": "Virgin Beach: white sand and blue water"
+    },
+    "bebandem": {
+      "file": null,
+      "needed": "Bebandem rice terraces"
+    },
+    "besakih": {
+      "file": null,
+      "needed": "Besakih Mother Temple with its tiered shrines"
+    },
+    "activities": {
+      "file": null,
+      "needed": "One photo per activity (see list in TODO.md)"
+    }
   },
   "trust": [
     "Driving guests since 2019",
@@ -45,25 +114,104 @@
     "English-speaking",
     "Real reviews"
   ],
-  "regions": ["South", "Central", "North & West", "East"],
+  "regions": [
+    "South",
+    "Central",
+    "North & West",
+    "East"
+  ],
   "transfers": [
-    { "id": "airport-kuta-legian", "name": "Airport / Kuta / Legian", "region": "South", "price": 800000 },
-    { "id": "seminyak-jimbaran-nusa-dua", "name": "Seminyak / Jimbaran / Nusa Dua", "region": "South", "price": 850000 },
-    { "id": "canggu-uluwatu", "name": "Canggu / Uluwatu", "region": "South", "price": 900000 },
-    { "id": "sanur", "name": "Sanur", "region": "South", "price": 650000 },
-    { "id": "tabanan", "name": "Tabanan", "region": "South", "price": 900000 },
-    { "id": "ubud", "name": "Ubud", "region": "Central", "price": 750000 },
-    { "id": "batur", "name": "Batur", "region": "Central", "price": 800000 },
-    { "id": "lovina", "name": "Lovina", "region": "North & West", "price": 700000 },
-    { "id": "munduk", "name": "Munduk", "region": "North & West", "price": 800000 },
-    { "id": "pemuteran", "name": "Pemuteran", "region": "North & West", "price": 900000 },
-    { "id": "gilimanuk", "name": "Gilimanuk", "region": "North & West", "price": 1000000 },
-    { "id": "candidasa", "name": "Candidasa", "region": "East", "price": 400000 },
-    { "id": "sidemen-padang-bai", "name": "Sidemen / Padang Bai", "region": "East", "price": 450000 },
-    { "id": "tulamben", "name": "Tulamben", "region": "East", "price": 350000 }
+    {
+      "id": "airport-kuta-legian",
+      "name": "Airport / Kuta / Legian",
+      "region": "South",
+      "price": 800000
+    },
+    {
+      "id": "seminyak-jimbaran-nusa-dua",
+      "name": "Seminyak / Jimbaran / Nusa Dua",
+      "region": "South",
+      "price": 850000
+    },
+    {
+      "id": "canggu-uluwatu",
+      "name": "Canggu / Uluwatu",
+      "region": "South",
+      "price": 900000
+    },
+    {
+      "id": "sanur",
+      "name": "Sanur",
+      "region": "South",
+      "price": 650000
+    },
+    {
+      "id": "tabanan",
+      "name": "Tabanan",
+      "region": "South",
+      "price": 900000
+    },
+    {
+      "id": "ubud",
+      "name": "Ubud",
+      "region": "Central",
+      "price": 750000
+    },
+    {
+      "id": "batur",
+      "name": "Batur",
+      "region": "Central",
+      "price": 800000
+    },
+    {
+      "id": "lovina",
+      "name": "Lovina",
+      "region": "North & West",
+      "price": 700000
+    },
+    {
+      "id": "munduk",
+      "name": "Munduk",
+      "region": "North & West",
+      "price": 800000
+    },
+    {
+      "id": "pemuteran",
+      "name": "Pemuteran",
+      "region": "North & West",
+      "price": 900000
+    },
+    {
+      "id": "gilimanuk",
+      "name": "Gilimanuk",
+      "region": "North & West",
+      "price": 1000000
+    },
+    {
+      "id": "candidasa",
+      "name": "Candidasa",
+      "region": "East",
+      "price": 400000
+    },
+    {
+      "id": "sidemen-padang-bai",
+      "name": "Sidemen / Padang Bai",
+      "region": "East",
+      "price": 450000
+    },
+    {
+      "id": "tulamben",
+      "name": "Tulamben",
+      "region": "East",
+      "price": 350000
+    }
   ],
   "transferInfo": {
-    "included": ["Fuel", "Parking", "Tolls"],
+    "included": [
+      "Fuel",
+      "Parking",
+      "Tolls"
+    ],
     "car": "Private car, A/C, up to 4 passengers plus luggage",
     "bothWays": "The price is the same in the other direction (for example Airport to Amed)."
   },
@@ -82,100 +230,292 @@
       "name": "Snorkeling Tour",
       "short": "Three of Amed's best snorkel spots in one trip.",
       "photo": "snorkel-jemeluk",
-      "gallery": ["snorkel-lipah", "shipwreck"],
+      "gallery": [
+        "snorkel-lipah",
+        "shipwreck"
+      ],
       "stops": [
-        { "name": "Jemeluk Underwater Temple" },
-        { "name": "Lipah Coral Garden" },
-        { "name": "Japanese Shipwreck (Banyuning)" }
+        {
+          "name": "Jemeluk Underwater Temple",
+          "places": [
+            "jemeluk"
+          ]
+        },
+        {
+          "name": "Lipah Coral Garden",
+          "places": [
+            "lipah"
+          ]
+        },
+        {
+          "name": "Japanese Shipwreck (Banyuning)",
+          "places": [
+            "shipwreck"
+          ]
+        }
       ],
       "choice": null,
       "duration": null,
       "price": null,
-      "included": ["Snorkel gear", "Oka as your driver and guide"],
+      "included": [
+        "Snorkel gear",
+        "Oka as your driver and guide"
+      ],
       "notIncluded": null,
-      "bring": ["Swimwear", "Towel", "Sun protection"],
-      "bringTodo": "Confirm with Oka: reef-safe sunscreen rule, water shoes, camera."
+      "bring": [
+        "Swimwear",
+        "Towel",
+        "Sun protection"
+      ],
+      "bringTodo": "Confirm with Oka: reef-safe sunscreen rule, water shoes, camera.",
+      "tags": [
+        "Snorkeling & sea"
+      ]
     },
     {
       "slug": "amlapura-tour",
       "name": "Amlapura Tour",
       "short": "Rice terraces, a mountain temple, palm-leaf books and a water garden.",
       "photo": "berina-terraces",
-      "gallery": ["lempuyang", "lontar-museum", "maha-gangga", "tirta-gangga", "tirta-gangga-cafe"],
-      "stops": [
-        { "name": "Berina Rice Terrace" },
-        { "name": "Lempuyang Temple or Lahangan Sweet", "choice": true },
-        { "name": "Lontar Museum (Museum Pustaka Lontar, Dukuh Penaban)" },
-        { "name": "Maha Gangga Valley" },
-        { "name": "Tirta Gangga" }
+      "gallery": [
+        "lempuyang",
+        "lontar-museum",
+        "maha-gangga",
+        "tirta-gangga",
+        "tirta-gangga-cafe"
       ],
-      "choice": ["Lempuyang Temple", "Lahangan Sweet"],
+      "stops": [
+        {
+          "name": "Berina Rice Terrace",
+          "places": [
+            "berina"
+          ]
+        },
+        {
+          "name": "Lempuyang Temple or Lahangan Sweet",
+          "choice": true,
+          "places": [
+            "lempuyang",
+            "lahangan-sweet"
+          ]
+        },
+        {
+          "name": "Lontar Museum (Museum Pustaka Lontar, Dukuh Penaban)",
+          "places": [
+            "lontar-museum"
+          ]
+        },
+        {
+          "name": "Maha Gangga Valley",
+          "places": [
+            "maha-gangga"
+          ]
+        },
+        {
+          "name": "Tirta Gangga",
+          "places": [
+            "tirta-gangga"
+          ]
+        }
+      ],
+      "choice": [
+        "Lempuyang Temple",
+        "Lahangan Sweet"
+      ],
       "duration": null,
       "price": null,
-      "included": ["Oka as your driver and guide"],
+      "included": [
+        "Oka as your driver and guide"
+      ],
       "notIncluded": null,
-      "bring": ["Sarong for temples", "Comfortable shoes", "Sun protection"],
-      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?"
+      "bring": [
+        "Sarong for temples",
+        "Comfortable shoes",
+        "Sun protection"
+      ],
+      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?",
+      "tags": [
+        "Temples",
+        "Rice terraces",
+        "Culture"
+      ]
     },
     {
       "slug": "ujung-water-palace-tour",
       "name": "Ujung Water Palace Tour",
       "short": "Terraces, a temple, an incense workshop and two water palaces.",
       "photo": "ujung",
-      "gallery": ["berina-terraces", "incense", "tirta-gangga", "lempuyang"],
-      "stops": [
-        { "name": "Berina Rice Terrace" },
-        { "name": "Lempuyang Temple or Lahangan Sweet", "choice": true },
-        { "name": "Incense-making workshop" },
-        { "name": "Tirta Gangga" },
-        { "name": "Ujung Water Palace (Taman Ujung)" }
+      "gallery": [
+        "berina-terraces",
+        "incense",
+        "tirta-gangga",
+        "lempuyang"
       ],
-      "choice": ["Lempuyang Temple", "Lahangan Sweet"],
+      "stops": [
+        {
+          "name": "Berina Rice Terrace",
+          "places": [
+            "berina"
+          ]
+        },
+        {
+          "name": "Lempuyang Temple or Lahangan Sweet",
+          "choice": true,
+          "places": [
+            "lempuyang",
+            "lahangan-sweet"
+          ]
+        },
+        {
+          "name": "Incense-making workshop",
+          "places": [
+            "incense"
+          ]
+        },
+        {
+          "name": "Tirta Gangga",
+          "places": [
+            "tirta-gangga"
+          ]
+        },
+        {
+          "name": "Ujung Water Palace (Taman Ujung)",
+          "places": [
+            "ujung"
+          ]
+        }
+      ],
+      "choice": [
+        "Lempuyang Temple",
+        "Lahangan Sweet"
+      ],
       "duration": null,
       "price": null,
-      "included": ["Oka as your driver and guide"],
+      "included": [
+        "Oka as your driver and guide"
+      ],
       "notIncluded": null,
-      "bring": ["Sarong for temples", "Comfortable shoes", "Sun protection"],
-      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?"
+      "bring": [
+        "Sarong for temples",
+        "Comfortable shoes",
+        "Sun protection"
+      ],
+      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?",
+      "tags": [
+        "Water palaces",
+        "Temples",
+        "Culture"
+      ]
     },
     {
       "slug": "white-sand-beach-tour",
       "name": "White Sand Beach Tour",
       "short": "A temple, water gardens and a quiet white beach.",
       "photo": "virgin-beach",
-      "gallery": ["lempuyang", "tirta-gangga", "ujung"],
-      "stops": [
-        { "name": "Lempuyang Temple or Lahangan Sweet", "choice": true },
-        { "name": "Tirta Gangga" },
-        { "name": "Ujung Water Palace" },
-        { "name": "Virgin Beach" }
+      "gallery": [
+        "lempuyang",
+        "tirta-gangga",
+        "ujung"
       ],
-      "choice": ["Lempuyang Temple", "Lahangan Sweet"],
+      "stops": [
+        {
+          "name": "Lempuyang Temple or Lahangan Sweet",
+          "choice": true,
+          "places": [
+            "lempuyang",
+            "lahangan-sweet"
+          ]
+        },
+        {
+          "name": "Tirta Gangga",
+          "places": [
+            "tirta-gangga"
+          ]
+        },
+        {
+          "name": "Ujung Water Palace",
+          "places": [
+            "ujung"
+          ]
+        },
+        {
+          "name": "Virgin Beach",
+          "places": [
+            "virgin-beach"
+          ]
+        }
+      ],
+      "choice": [
+        "Lempuyang Temple",
+        "Lahangan Sweet"
+      ],
       "duration": null,
       "price": null,
-      "included": ["Oka as your driver and guide"],
+      "included": [
+        "Oka as your driver and guide"
+      ],
       "notIncluded": null,
-      "bring": ["Sarong for temples", "Swimwear and towel", "Sun protection"],
-      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?"
+      "bring": [
+        "Sarong for temples",
+        "Swimwear and towel",
+        "Sun protection"
+      ],
+      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?",
+      "tags": [
+        "Beach",
+        "Water palaces",
+        "Temples"
+      ]
     },
     {
       "slug": "mother-temple-tour",
       "name": "Mother Temple Tour",
       "short": "Tirta Gangga, rice terraces and Besakih, the Mother Temple.",
       "photo": "tirta-gangga-cafe",
-      "gallery": ["tirta-gangga", "bebandem", "besakih", "temple-sarong"],
+      "gallery": [
+        "tirta-gangga",
+        "bebandem",
+        "besakih",
+        "temple-sarong"
+      ],
       "stops": [
-        { "name": "Tirta Gangga" },
-        { "name": "Bebandem rice terraces" },
-        { "name": "Besakih, the Mother Temple" }
+        {
+          "name": "Tirta Gangga",
+          "places": [
+            "tirta-gangga"
+          ]
+        },
+        {
+          "name": "Bebandem rice terraces",
+          "places": [
+            "bebandem"
+          ]
+        },
+        {
+          "name": "Besakih, the Mother Temple",
+          "places": [
+            "besakih"
+          ]
+        }
       ],
       "choice": null,
       "duration": null,
       "price": null,
-      "included": ["Oka as your driver and guide"],
+      "included": [
+        "Oka as your driver and guide"
+      ],
       "notIncluded": null,
-      "bring": ["Sarong for temples", "Comfortable shoes", "Sun protection"],
-      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?"
+      "bring": [
+        "Sarong for temples",
+        "Comfortable shoes",
+        "Sun protection"
+      ],
+      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?",
+      "tags": [
+        "Temples",
+        "Rice terraces",
+        "Water palaces"
+      ]
     }
   ],
   "activityThemes": [
@@ -183,57 +523,246 @@
       "id": "sunrise-volcanoes",
       "name": "Sunrise & volcanoes",
       "items": [
-        { "name": "Sunrise or sunset at Lahangan Sweet", "price": null },
-        { "name": "Sunrise trekking on Mount Batur", "price": null },
-        { "name": "Sunrise trekking on Mount Agung", "price": null },
-        { "name": "Sunrise jeep tour at Mount Batur", "price": null }
+        {
+          "name": "Sunrise or sunset at Lahangan Sweet",
+          "price": null
+        },
+        {
+          "name": "Sunrise trekking on Mount Batur",
+          "price": null
+        },
+        {
+          "name": "Sunrise trekking on Mount Agung",
+          "price": null
+        },
+        {
+          "name": "Sunrise jeep tour at Mount Batur",
+          "price": null
+        }
       ]
     },
     {
       "id": "temples-purification",
       "name": "Temples & purification",
       "items": [
-        { "name": "Purification at Tirta Empul", "price": null },
-        { "name": "Purification at Taman Beji waterfall", "price": null },
-        { "name": "Ulun Danu Beratan Temple", "price": null },
-        { "name": "Full day Uluwatu Temple with Kecak dance", "price": null },
-        { "name": "Sunset at Tanah Lot Temple with Kecak dance", "price": null }
+        {
+          "name": "Purification at Tirta Empul",
+          "price": null
+        },
+        {
+          "name": "Purification at Taman Beji waterfall",
+          "price": null
+        },
+        {
+          "name": "Ulun Danu Beratan Temple",
+          "price": null
+        },
+        {
+          "name": "Full day Uluwatu Temple with Kecak dance",
+          "price": null
+        },
+        {
+          "name": "Sunset at Tanah Lot Temple with Kecak dance",
+          "price": null
+        }
       ]
     },
     {
       "id": "culture-nature",
       "name": "Culture & nature",
       "items": [
-        { "name": "Tenganan traditional village", "price": null },
-        { "name": "Swing at Tegallalang rice terrace", "price": null },
-        { "name": "Waterfalls", "price": null, "todo": "Which waterfalls? Ask Oka." },
-        { "name": "Swim with dolphins at Lovina", "price": null }
+        {
+          "name": "Tenganan traditional village",
+          "price": null
+        },
+        {
+          "name": "Swing at Tegallalang rice terrace",
+          "price": null
+        },
+        {
+          "name": "Waterfalls",
+          "price": null,
+          "todo": "Which waterfalls? Ask Oka."
+        },
+        {
+          "name": "Swim with dolphins at Lovina",
+          "price": null
+        }
       ]
     },
     {
       "id": "adventure",
       "name": "Adventure",
       "items": [
-        { "name": "ATV ride", "price": null },
-        { "name": "Rafting", "price": null }
+        {
+          "name": "ATV ride",
+          "price": null
+        },
+        {
+          "name": "Rafting",
+          "price": null
+        }
       ]
     }
   ],
   "reviews": [],
   "reviewsTodo": "Paste Oka's real reviews here, each with author, date, text and the Google or TripAdvisor link.",
   "faq": [
-    { "q": "How much is a transfer from Amed?", "a": "It depends on where you are going. Prices are per car, not per person. See the full price list on the Transfers page, or use the price finder on the home page." },
-    { "q": "What is included in the transfer price?", "a": "Fuel, parking and tolls are included. You pay one price per car." },
-    { "q": "How many people can come?", "a": "Up to 4 passengers, with luggage. The car has A/C." },
-    { "q": "Is the price the same in the other direction?", "a": "Yes. Airport to Amed costs the same as Amed to the airport." },
-    { "q": "How do I book?", "a": "Tap the WhatsApp button, send the pre-filled message, and tell me your date, time and hotel. I will confirm quickly." },
-    { "q": "Do you speak English?", "a": "Yes, fluent English. I love explaining Balinese history, culture and how ceremonies work." },
-    { "q": "How do I pay?", "a": "[TODO: payment methods (cash IDR, bank transfer, other?)]" },
-    { "q": "Do I need to pay a deposit?", "a": "[TODO: deposit yes/no and how much]" },
-    { "q": "What if I need to cancel?", "a": "[TODO: cancellation policy]" },
-    { "q": "Are entrance fees included in the tours?", "a": "[TODO: entrance fees included or not, per tour]" },
-    { "q": "Do you have a child seat?", "a": "[TODO: child seat available? free or paid?]" },
-    { "q": "Can you pick me up outside Amed?", "a": "[TODO: pickup outside Amed, extra charge?]" },
-    { "q": "What is the price of a tour or an activity?", "a": "I will tell you the price on WhatsApp. Just tap the Book button on the tour you like." }
+    {
+      "q": "How much is a transfer from Amed?",
+      "a": "It depends on where you are going. Prices are per car, not per person. See the full price list on the Transfers page, or use the price finder on the home page."
+    },
+    {
+      "q": "What is included in the transfer price?",
+      "a": "Fuel, parking and tolls are included. You pay one price per car."
+    },
+    {
+      "q": "How many people can come?",
+      "a": "Up to 4 passengers, with luggage. The car has A/C."
+    },
+    {
+      "q": "Is the price the same in the other direction?",
+      "a": "Yes. Airport to Amed costs the same as Amed to the airport."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Tap the WhatsApp button, send the pre-filled message, and tell me your date, time and hotel. I will confirm quickly."
+    },
+    {
+      "q": "Do you speak English?",
+      "a": "Yes, fluent English. I love explaining Balinese history, culture and how ceremonies work."
+    },
+    {
+      "q": "How do I pay?",
+      "a": "[TODO: payment methods (cash IDR, bank transfer, other?)]"
+    },
+    {
+      "q": "Do I need to pay a deposit?",
+      "a": "[TODO: deposit yes/no and how much]"
+    },
+    {
+      "q": "What if I need to cancel?",
+      "a": "[TODO: cancellation policy]"
+    },
+    {
+      "q": "Are entrance fees included in the tours?",
+      "a": "[TODO: entrance fees included or not, per tour]"
+    },
+    {
+      "q": "Do you have a child seat?",
+      "a": "[TODO: child seat available? free or paid?]"
+    },
+    {
+      "q": "Can you pick me up outside Amed?",
+      "a": "[TODO: pickup outside Amed, extra charge?]"
+    },
+    {
+      "q": "What is the price of a tour or an activity?",
+      "a": "I will tell you the price on WhatsApp. Just tap the Book button on the tour you like."
+    }
+  ],
+  "map": {
+    "_note": "lat/lng for the tours map. approx:true means the pin is only an approximate area and must be confirmed by Oka (see TODO.md). Sources: Wikipedia, AroundUs, PADI, Wikivoyage listings.",
+    "hub": {
+      "name": "Amed",
+      "lat": -8.34,
+      "lng": 115.669,
+      "approx": true
+    },
+    "places": {
+      "jemeluk": {
+        "name": "Jemeluk Underwater Temple",
+        "lat": -8.33751,
+        "lng": 115.65961,
+        "approx": true
+      },
+      "lipah": {
+        "name": "Lipah Coral Garden",
+        "lat": -8.349,
+        "lng": 115.682,
+        "approx": true
+      },
+      "shipwreck": {
+        "name": "Japanese Shipwreck (Banyuning)",
+        "lat": -8.3535,
+        "lng": 115.6905,
+        "approx": true
+      },
+      "berina": {
+        "name": "Berina Rice Terrace",
+        "lat": -8.372,
+        "lng": 115.615,
+        "approx": true
+      },
+      "lempuyang": {
+        "name": "Lempuyang Temple",
+        "lat": -8.3915,
+        "lng": 115.6313,
+        "approx": true
+      },
+      "lahangan-sweet": {
+        "name": "Lahangan Sweet",
+        "lat": -8.385,
+        "lng": 115.64,
+        "approx": true
+      },
+      "lontar-museum": {
+        "name": "Lontar Museum (Dukuh Penaban)",
+        "lat": -8.408,
+        "lng": 115.612,
+        "approx": true
+      },
+      "maha-gangga": {
+        "name": "Maha Gangga Valley",
+        "lat": -8.4,
+        "lng": 115.587,
+        "approx": true
+      },
+      "tirta-gangga": {
+        "name": "Tirta Gangga",
+        "lat": -8.41194,
+        "lng": 115.5875,
+        "approx": false
+      },
+      "incense": {
+        "name": "Incense-making workshop",
+        "lat": null,
+        "lng": null,
+        "approx": true,
+        "todo": "location of the workshop"
+      },
+      "ujung": {
+        "name": "Ujung Water Palace (Taman Ujung)",
+        "lat": -8.46306,
+        "lng": 115.63056,
+        "approx": false
+      },
+      "virgin-beach": {
+        "name": "Virgin Beach",
+        "lat": -8.5001,
+        "lng": 115.611,
+        "approx": false
+      },
+      "bebandem": {
+        "name": "Bebandem rice terraces",
+        "lat": -8.4046,
+        "lng": 115.5395,
+        "approx": true
+      },
+      "besakih": {
+        "name": "Besakih, the Mother Temple",
+        "lat": -8.37437,
+        "lng": 115.45094,
+        "approx": false
+      }
+    }
+  },
+  "tourFilters": [
+    "Temples",
+    "Water palaces",
+    "Rice terraces",
+    "Beach",
+    "Snorkeling & sea",
+    "Culture"
   ]
 }
