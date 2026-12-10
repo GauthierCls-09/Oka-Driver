@@ -1,0 +1,18 @@
+---
+import site from '../data/site.json';
+const { mode = 'overview', tour = null, class: cls = '' } = Astro.props;
+const data = {
+  mode,
+  hub: site.map.hub,
+  places: site.map.places,
+  tours: site.tours.map((t) => ({ slug: t.slug, name: t.name, tags: t.tags, stops: t.stops.map((s: any) => s.places) })),
+  active: tour?.slug ?? null,
+};
+---
+<div class:list={['map-box', cls]} data-map data-mode={mode}>
+  <div class="map-canvas" role="region" aria-label="Map of the tour stops"></div>
+  <p class="map-note">Pins are approximate. Dashed lines show the order of stops, not the road.
+    <span class="todo">[TODO: Oka to confirm pin positions]</span></p>
+  <noscript><p class="map-note">The map needs JavaScript. See the list of stops instead.</p></noscript>
+</div>
+<script type="application/json" id="map-data" set:html={JSON.stringify(data)} />

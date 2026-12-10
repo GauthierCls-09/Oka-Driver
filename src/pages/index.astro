@@ -13,19 +13,20 @@ import { generalMessage } from '../lib/wa';
 const featured = ['snorkeling-tour', 'amlapura-tour', 'mother-temple-tour'].map((s) => site.tours.find((t) => t.slug === s)!);
 const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
 ---
-<Base title="Amed Private Driver & Transfers | Oka, English-Speaking Guide" description="Private driver in Amed, East Bali. See transfer prices from Amed to the airport, Ubud and more, then book on WhatsApp. East Bali tours and day trips with Oka, a local Balinese storyteller." ogPhoto="hero" current="/">
+<Base title="Amed Private Driver & Transfers | Oka, English-Speaking Guide" description="Private driver in Amed, East Bali. See transfer prices from Amed to the airport, Ubud and more, then book on WhatsApp. East Bali tours and day trips with Oka, a local Balinese storyteller." ogPhoto="hero" current="/" hero>
   <section class="hero" aria-labelledby="hero-h">
-    <Photo name="hero" class="hero-bg" eager sizes="100vw" widths={[480, 768, 1024, 1400, 1600]} />
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Amed, East Bali · Private driver</p>
-        <h1 id="hero-h">Welcome! I'm Oka. Let me show you Bali.</h1>
-        <p class="sub">A friendly local driver from Amed. I take you anywhere in Bali, and I tell you the stories behind what you see.</p>
+    <Photo name="hero" class="hero-bg" eager sizes="100vw" widths={[480, 768, 1024, 1400, 1800]} />
+    <svg class="swoosh" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <path d="M-40 470 C 180 330, 380 300, 470 400 C 560 500, 470 590, 360 540 C 250 490, 330 340, 560 290 C 820 235, 1060 330, 1480 150" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" opacity=".7"/>
+    </svg>
+    <div class="wrap hero-inner">
+      <h1 id="hero-h">Welcome to <em>East Bali</em></h1>
+      <div class="hero-side">
+        <p class="sub">Hi, I'm Oka, a local driver from Amed. I take you anywhere in Bali, and I tell you the stories behind what you see.</p>
         <div class="actions">
-          <WaButton text={generalMessage()} label="Chat with me on WhatsApp" />
-          <a class="btn btn-line" href="/east-bali-tours/">See East Bali tours</a>
+          <WaButton variant="dark" text={generalMessage()} label="Chat with me" />
+          <a class="btn btn-glass" href="/east-bali-tours/">See the tours</a>
         </div>
-        <ul class="chips" aria-label="Highlights"><li>Local Balinese</li><li>English-speaking</li><li>Since 2019</li></ul>
       </div>
     </div>
   </section>
