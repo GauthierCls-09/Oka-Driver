@@ -23,7 +23,6 @@ Everything lives in **`src/data/site.json`**:
 - `reviews`: add `{ "author", "date", "text", "source", "url" }` objects. Only real reviews.
 - `faq`: questions and answers.
 
-Stories of Bali are Markdown files in `src/content/stories/`. Each fact has a `<!-- TODO: Oka to verify -->` comment. Remove it only after Oka checks the fact, and remove the DRAFT banner in `src/pages/stories/[slug].astro`.
 
 ## Map
 The tours pages show a map (Leaflet, self-hosted in `public/vendor/leaflet/`, loaded only when the map comes into view). Pins and routes come from `map.places` and each tour's `stops[].places` in `site.json`. To fix a pin, edit its `lat` / `lng` and set `"approx": false`. Tiles are from OpenStreetMap (see TODO.md).
@@ -51,10 +50,9 @@ Astro i18n is enabled (`astro.config.mjs`). Copy `src/data/site.json` to `src/da
 ## Structure
 ```
 src/data/site.json      all content, prices, FAQ, photo registry
-src/content/stories/    Markdown stories (drafts)
 src/lib/wa.ts           WhatsApp links and message templates, IDR formatting
 src/components/         PriceFinder, BookingForm, TourBook, TourCard, Photo...
-src/pages/              home, transfers, east-bali-tours, activities, about, stories, contact
+src/pages/              home, transfers, east-bali-tours, activities, about, contact
 src/scripts/booking.ts  the only client JavaScript (finder, tour choice, form, menu)
 public/fonts/           self-hosted Fraunces (display) and Atkinson Hyperlegible (body)
 ```

@@ -12,7 +12,6 @@ Run `node scripts/list-todos.mjs` after a build to see them page by page.
 - [ ] **Activity prices**: all are "ask me" by design. Add numbers only if Oka wants them shown.
 - [ ] **Practical info** → `practical` in `site.json`: car model and seats, payment methods, deposit, cancellation policy, entrance fees, child seat, pickup outside Amed. Matching FAQ answers: edit the `faq` entries marked [TODO].
 - [ ] **About Oka**: his own story (3 to 5 paragraphs).
-- [ ] **Stories of Bali** (4 drafts): every sentence marked `<!-- TODO: Oka to verify -->` must be checked, and a personal story added to each.
 - [ ] Optional: email, Instagram, `sameAs` social links in JSON-LD.
 - [ ] Confirm region grouping of transfers (Tabanan is under South, Batur under Central, Sidemen / Padang Bai under East).
 
