@@ -79,8 +79,8 @@ if (box && dataEl) {
         });
       });
       path.push(hub);
-      overlay.push(L.polyline(path, { color: '#ffb627', weight: 4, dashArray: '2 9', lineCap: 'round', opacity: 1 }).addTo(map));
-      overlay.push(L.polyline(path, { color: '#071f33', weight: 7, opacity: 0.18, lineCap: 'round' }).addTo(map).bringToBack());
+      overlay.push(L.polyline(path, { color: '#f29e38', weight: 4, dashArray: '2 9', lineCap: 'round', opacity: 1 }).addTo(map));
+      overlay.push(L.polyline(path, { color: '#3b2a20', weight: 7, opacity: 0.18, lineCap: 'round' }).addTo(map).bringToBack());
       pts.push(hub);
     }
     if (fit) {

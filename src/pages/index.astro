@@ -86,7 +86,7 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
 
   <Reviews />
 
-  <section aria-labelledby="faq-h">
+  <section class="alt" aria-labelledby="faq-h">
     <div class="wrap prose">
       <p class="eyebrow">FAQ</p><h2 id="faq-h">Quick answers</h2>
       <Faq limit={6} />
@@ -94,7 +94,7 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
     </div>
   </section>
 
-  <section class="alt" id="contact" aria-labelledby="contact-h">
+  <section id="contact" aria-labelledby="contact-h">
     <div class="wrap">
       <div class="cta-band" style="margin-bottom:2.5rem">
         <div><h2 id="contact-h">Ready to go? Say hi on WhatsApp.</h2><p>{site.business.whatsappDisplay} · I answer questions about prices, dates and places.</p></div>
