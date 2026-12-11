@@ -276,3 +276,6 @@ blockquote{margin:0;padding:1.2rem 1.4rem;background:#fff;border-radius:var(--r)
 .fee li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-top:1px solid var(--line)}
 .fee li:first-child{border-top:0}
 .fee strong{white-space:nowrap;color:var(--ocean)}
+
+.contact-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.4rem}
+.contact-list strong{display:inline-block;min-width:6.5rem}

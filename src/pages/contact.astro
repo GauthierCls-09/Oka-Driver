@@ -15,7 +15,11 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
       <h1>Message me on WhatsApp</h1>
       <p class="lead">The fastest way to reach me: <strong>{site.business.whatsappDisplay}</strong>. I serve all of Bali, and I am based in Amed.</p>
       <p><WaButton text={generalMessage()} label="Open WhatsApp" /></p>
-      <p class="small">Email / Instagram: <span class="todo">[TODO: add if Oka wants them shown]</span></p>
+      <ul class="contact-list">
+        <li><strong>Email</strong> <a href={`mailto:${site.business.email}`}>{site.business.email}</a></li>
+        <li><strong>Instagram</strong> <a href={site.business.instagramUrl} rel="noopener">@{site.business.instagram}</a></li>
+        <li><strong>Facebook</strong> {site.business.facebookUrl ? <a href={site.business.facebookUrl} rel="noopener">{site.business.facebook}</a> : <>{site.business.facebook} <span class="todo">[TODO: Facebook page link]</span></>}</li>
+      </ul>
     </div>
   </section>
   <section class="alt"><div class="wrap two"><div><h2>Where I am</h2><MapCard /></div><BookingForm /></div></section>

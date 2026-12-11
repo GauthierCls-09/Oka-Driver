@@ -13,7 +13,7 @@ Run `node scripts/list-todos.mjs` after a build to see them page by page.
 - [ ] **Activity prices**: all are "ask me" by design. Add numbers only if Oka wants them shown.
 - [x] Practical info answered: car (Toyota Avanza 2016), payment, deposit, child seat, pickup, waiting time, WhatsApp 24 h. Still open: **cancellation policy**.
 - [x] About Oka: his story added (confirmed: first-born and only boy).
-- [ ] Optional: email, Instagram, `sameAs` social links in JSON-LD.
+- [x] Email and Instagram added. Still open: Facebook page link (only the name "Oka Prayoga" is shown).
 - [ ] Confirm region grouping of transfers (Tabanan is under South, Batur under Central, Sidemen / Padang Bai under East).
 
 ## Map (tours pages)
