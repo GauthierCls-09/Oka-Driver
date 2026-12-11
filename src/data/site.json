@@ -220,7 +220,7 @@
     "payment": null,
     "deposit": null,
     "cancellation": null,
-    "entranceFees": null,
+    "entranceFees": "Not included in the tour. You pay at the gate, per person. See the list on each tour page. If you want me to include them, ask me.",
     "childSeat": null,
     "pickupOutsideAmed": null
   },
@@ -255,13 +255,19 @@
         }
       ],
       "choice": null,
-      "duration": null,
+      "duration": "Starts 8 am, flexible",
       "price": null,
       "included": [
-        "Snorkel gear",
-        "Oka as your driver and guide"
+        "Oka as your driver and guide",
+        "Drinks",
+        "Parking",
+        "Tips",
+        "Snorkel gear"
       ],
-      "notIncluded": null,
+      "notIncluded": [
+        "Entrance fees (see the list below)",
+        "Food"
+      ],
       "bring": [
         "Swimwear",
         "Towel",
@@ -270,7 +276,8 @@
       "bringTodo": "Confirm with Oka: reef-safe sunscreen rule, water shoes, camera.",
       "tags": [
         "Snorkeling & sea"
-      ]
+      ],
+      "fees": []
     },
     {
       "slug": "amlapura-tour",
@@ -322,22 +329,33 @@
         "Lempuyang Temple",
         "Lahangan Sweet"
       ],
-      "duration": null,
+      "duration": "Starts 8 am, flexible",
       "price": null,
       "included": [
-        "Oka as your driver and guide"
+        "Oka as your driver and guide",
+        "Drinks",
+        "Parking",
+        "Tips"
       ],
-      "notIncluded": null,
+      "notIncluded": [
+        "Entrance fees (see the list below)",
+        "Food"
+      ],
       "bring": [
-        "Sarong for temples",
         "Comfortable shoes",
-        "Sun protection"
+        "Sun protection",
+        "Sarong: included in your Lempuyang ticket"
       ],
-      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?",
+      "bringTodo": "Lahangan Sweet and Tirta Gangga: is a sarong needed?",
       "tags": [
         "Temples",
         "Rice terraces",
         "Culture"
+      ],
+      "fees": [
+        "lempuyang",
+        "lahangan",
+        "tirta"
       ]
     },
     {
@@ -389,22 +407,33 @@
         "Lempuyang Temple",
         "Lahangan Sweet"
       ],
-      "duration": null,
+      "duration": "Starts 8 am, flexible",
       "price": null,
       "included": [
-        "Oka as your driver and guide"
+        "Oka as your driver and guide",
+        "Drinks",
+        "Parking",
+        "Tips"
       ],
-      "notIncluded": null,
+      "notIncluded": [
+        "Entrance fees (see the list below)",
+        "Food"
+      ],
       "bring": [
-        "Sarong for temples",
         "Comfortable shoes",
-        "Sun protection"
+        "Sun protection",
+        "Sarong: included in your Lempuyang ticket"
       ],
-      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?",
+      "bringTodo": "Lahangan Sweet and Tirta Gangga: is a sarong needed?",
       "tags": [
         "Water palaces",
         "Temples",
         "Culture"
+      ],
+      "fees": [
+        "lempuyang",
+        "lahangan",
+        "tirta"
       ]
     },
     {
@@ -449,22 +478,34 @@
         "Lempuyang Temple",
         "Lahangan Sweet"
       ],
-      "duration": null,
+      "duration": "Starts 8 am, flexible",
       "price": null,
       "included": [
-        "Oka as your driver and guide"
+        "Oka as your driver and guide",
+        "Drinks",
+        "Parking",
+        "Tips"
       ],
-      "notIncluded": null,
+      "notIncluded": [
+        "Entrance fees (see the list below)",
+        "Food"
+      ],
       "bring": [
-        "Sarong for temples",
         "Swimwear and towel",
-        "Sun protection"
+        "Sun protection",
+        "Sarong: included in your Lempuyang ticket"
       ],
-      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?",
+      "bringTodo": "Lahangan Sweet and Tirta Gangga: is a sarong needed?",
       "tags": [
         "Beach",
         "Water palaces",
         "Temples"
+      ],
+      "fees": [
+        "lempuyang",
+        "lahangan",
+        "tirta",
+        "virgin"
       ]
     },
     {
@@ -499,22 +540,32 @@
         }
       ],
       "choice": null,
-      "duration": null,
+      "duration": "Starts 8 am, flexible",
       "price": null,
       "included": [
-        "Oka as your driver and guide"
+        "Oka as your driver and guide",
+        "Drinks",
+        "Parking",
+        "Tips"
       ],
-      "notIncluded": null,
+      "notIncluded": [
+        "Entrance fees (see the list below)",
+        "Food"
+      ],
       "bring": [
-        "Sarong for temples",
         "Comfortable shoes",
-        "Sun protection"
+        "Sun protection",
+        "Sarong: included in your Besakih ticket"
       ],
-      "bringTodo": "Confirm with Oka: is a sarong provided or rented at the temple?",
+      "bringTodo": null,
       "tags": [
         "Temples",
         "Rice terraces",
         "Water palaces"
+      ],
+      "fees": [
+        "tirta",
+        "besakih"
       ]
     }
   ],
@@ -646,7 +697,7 @@
     },
     {
       "q": "Are entrance fees included in the tours?",
-      "a": "[TODO: entrance fees included or not, per tour]"
+      "a": "No. Entrance fees and food are not included. Drinks, tips and parking are included. Entrance fees are paid at the gate, per person: Lempuyang IDR 50,000 shuttle plus IDR 75,000 ticket (sarong included), Lahangan Sweet IDR 100,000 (shuttle included), Tirta Gangga IDR 90,000 (swimming included), Besakih IDR 150,000 (sarong, shuttle up and a local guide included), Virgin Beach IDR 20,000. If you want me to include the fees, ask me."
     },
     {
       "q": "Do you have a child seat?",
@@ -657,8 +708,12 @@
       "a": "[TODO: pickup outside Amed, extra charge?]"
     },
     {
+      "q": "How long does a tour last?",
+      "a": "Tours start at 8 am. The length depends on you: if you want to stay longer at a place, we take more time."
+    },
+    {
       "q": "What is the price of a tour or an activity?",
-      "a": "I will tell you the price on WhatsApp. Just tap the Book button on the tour you like."
+      "a": "It depends on the tour, and you can personalise it. I give you the price on WhatsApp. Tap the Book button on the tour you like."
     }
   ],
   "map": {
@@ -764,5 +819,62 @@
     "Beach",
     "Snorkeling & sea",
     "Culture"
-  ]
+  ],
+  "fees": {
+    "lempuyang": {
+      "name": "Lempuyang Temple",
+      "items": [
+        {
+          "label": "Shuttle bus, up and down",
+          "price": 50000
+        },
+        {
+          "label": "Entrance ticket (sarong included)",
+          "price": 75000
+        }
+      ]
+    },
+    "lahangan": {
+      "name": "Lahangan Sweet",
+      "items": [
+        {
+          "label": "Ticket, shuttle bus included",
+          "price": 100000
+        }
+      ]
+    },
+    "tirta": {
+      "name": "Tirta Gangga",
+      "items": [
+        {
+          "label": "Entrance ticket (swimming included if you want to swim)",
+          "price": 90000
+        }
+      ]
+    },
+    "besakih": {
+      "name": "Besakih Temple",
+      "items": [
+        {
+          "label": "Ticket with sarong, shuttle bus going up and a local guide",
+          "price": 150000
+        }
+      ]
+    },
+    "virgin": {
+      "name": "Virgin Beach",
+      "items": [
+        {
+          "label": "Entrance ticket",
+          "price": 20000
+        }
+      ]
+    }
+  },
+  "feesNote": "Prices are per person, paid at the gate. Entrance fees are not included in the tour. If you want me to include them, ask me.",
+  "tourInfo": {
+    "start": "8 am",
+    "durationText": "Starts at 8 am. Flexible: stay longer at any stop and we take the time you need.",
+    "personalise": "Your tour, your way. You can personalise what you want, and the price depends on the tour. Ask me on WhatsApp."
+  }
 }

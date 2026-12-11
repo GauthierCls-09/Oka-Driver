@@ -5,8 +5,9 @@ Run `node scripts/list-todos.mjs` after a build to see them page by page.
 ## Needed from Oka
 - [ ] **Real reviews** with Google / TripAdvisor links → `reviews` in `site.json`. The reviews section shows a TODO until then. The trust bar says "Real reviews", so add them before launch.
 - [ ] **Tour prices** (5 tours) → `tours[].price`. Until then: "Ask me for the price".
-- [ ] **Tour durations** (5 tours) → `tours[].duration`.
-- [ ] **What is not included** per tour (entrance fees? food? tips?) → `tours[].notIncluded`. Also check "Included" (only the snorkel gear and "Oka as your driver and guide" are listed).
+- [x] Tour durations: start 8 am, flexible (answered).
+- [x] Not included: entrance fees and food (answered). Still open: **entrance fees for the other stops** (Berina, Lontar Museum, Maha Gangga, Ujung, Bebandem, incense workshop, snorkel spots).
+- [x] (old) **What is not included** per tour (entrance fees? food? tips?) → `tours[].notIncluded`. Also check "Included" (only the snorkel gear and "Oka as your driver and guide" are listed).
 - [ ] **What to bring** per tour: confirm lists and sarong policy (provided or rented?).
 - [ ] **Waterfalls**: which ones? (Activities → Culture & nature.)
 - [ ] **Activity prices**: all are "ask me" by design. Add numbers only if Oka wants them shown.
