@@ -20,7 +20,8 @@ const org = {
   address: { '@type': 'PostalAddress', addressLocality: 'Amed', addressRegion: 'Bali', addressCountry: 'ID' },
   knowsLanguage: 'en',
   founder: { '@type': 'Person', name: b.name },
-  sameAs: [] as string[],
+  sameAs: [b.instagramUrl].filter(Boolean) as string[],
+  email: b.email,
 };
 const nav = [
   ['/transfers/', 'Transfers'], ['/east-bali-tours/', 'East Bali tours'], ['/activities/', 'Activities'],
@@ -60,7 +61,7 @@ const nav = [
       <div>
         <a class="foot-brand" href="/"><img src="/logo/mark-light.svg" alt="" width="56" height="55" /><span>Oka<small>Your driver &amp; guide in Bali</small></span></a>
         <p>{b.tagline}</p>
-        <p class="small">WhatsApp: <a href={`https://wa.me/${b.whatsappNumber}`}>{b.whatsappDisplay}</a><br />Based in {b.base}. No cookies, no trackers.</p>
+        <p class="small">WhatsApp: <a href={`https://wa.me/${b.whatsappNumber}`}>{b.whatsappDisplay}</a><br />Email: <a href={`mailto:${b.email}`}>{b.email}</a><br />Instagram: <a href={b.instagramUrl} rel="noopener">@{b.instagram}</a><br />Based in {b.base}. No cookies, no trackers.</p>
       </div>
       <div><h2>Rides &amp; tours</h2><ul>
         <li><a href="/transfers/">Transfers from Amed</a></li><li><a href="/east-bali-tours/">East Bali tours</a></li><li><a href="/activities/">Activities across Bali</a></li></ul></div>

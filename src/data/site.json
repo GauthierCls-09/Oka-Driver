@@ -8,10 +8,13 @@
     "base": "Amed, East Bali",
     "whatsappNumber": "6285711211406",
     "whatsappDisplay": "+62 857-1121-1406",
-    "email": null,
-    "instagram": null,
+    "email": "igedeokaprayoga@gmail.com",
+    "instagram": "okaprayoga__",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Amed+Bali",
-    "siteUrlTodo": "Set the real domain in astro.config.mjs (SITE_URL)."
+    "siteUrlTodo": "Set the real domain in astro.config.mjs (SITE_URL).",
+    "instagramUrl": "https://www.instagram.com/okaprayoga__/",
+    "facebook": "Oka Prayoga",
+    "facebookUrl": null
   },
   "photos": {
     "hero": {
