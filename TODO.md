@@ -11,7 +11,7 @@ Run `node scripts/list-todos.mjs` after a build to see them page by page.
 - [x] What to bring and sarong: answered (sarong free with Lempuyang and Besakih tickets; not needed at Lahangan Sweet and Tirta Gangga).
 - [x] Waterfalls: Sekumpul, Gitgit, Tukad Cepung, Kanto Lampo, Tegenungan (answered).
 - [ ] **Activity prices**: all are "ask me" by design. Add numbers only if Oka wants them shown.
-- [x] Practical info answered: car (Toyota Avanza 2016), payment, deposit, child seat, pickup, waiting time, WhatsApp 24 h. Still open: **cancellation policy**.
+- [x] Practical info answered: car (Toyota Avanza 2016), payment, deposit, child seat, pickup, waiting time, WhatsApp 24 h. Still open: **cancellation policy**, and the **maximum number of passengers** (car has 7 seats; the original brief said 4).
 - [x] About Oka: his story added (confirmed: first-born and only boy).
 - [x] Email and Instagram added. Still open: Facebook page link (only the name "Oka Prayoga" is shown).
 - [ ] Confirm region grouping of transfers (Tabanan is under South, Batur under Central, Sidemen / Padang Bai under East).
