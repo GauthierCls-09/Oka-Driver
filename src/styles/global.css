@@ -267,3 +267,12 @@ blockquote{margin:0;padding:1.2rem 1.4rem;background:#fff;border-radius:var(--r)
 .foot-brand{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem;color:#fff;font:800 1.7rem var(--display);letter-spacing:-.02em;text-decoration:none}
 .foot-brand img{width:56px;height:auto}
 .foot-brand small{display:block;font:600 .8rem var(--body);color:var(--glow);letter-spacing:0}
+
+.fee-grid{display:grid;gap:1rem;margin:1rem 0}
+@media (min-width:48rem){.fee-grid{grid-template-columns:repeat(2,1fr)}}
+.fee{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem 1.2rem}
+.fee h3{margin:0 0 .4rem;font-size:1.1rem}
+.fee ul{list-style:none;margin:0;padding:0}
+.fee li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-top:1px solid var(--line)}
+.fee li:first-child{border-top:0}
+.fee strong{white-space:nowrap;color:var(--ocean)}

@@ -6,6 +6,7 @@ import TourBook from '../../components/TourBook.astro';
 import Practical from '../../components/Practical.astro';
 import TourMap from '../../components/TourMap.astro';
 import site from '../../data/site.json';
+import { formatIDR } from '../../lib/wa';
 export function getStaticPaths() {
   return site.tours.map((tour) => ({ params: { slug: tour.slug }, props: { tour } }));
 }
@@ -34,7 +35,8 @@ const seoDesc = `${tour.name} from Amed: ${stopNames.join(', ')}. Private tour w
         </div>
         <div class="finder" style="max-width:none">
           <p style="margin:0"><Price price={tour.price} /> {tour.price ? <small>per car</small> : null}</p>
-          <p>Duration: {tour.duration ?? <span class="todo">[TODO: duration]</span>}</p>
+          <p>{site.tourInfo.durationText}</p>
+          <p class="small">{site.tourInfo.personalise}</p>
           <TourBook tour={tour} />
         </div>
       </div>
@@ -59,12 +61,27 @@ const seoDesc = `${tour.name} from Amed: ${stopNames.join(', ')}. Private tour w
     </div>
   </section>
 
+  {tour.fees.length > 0 && (
+    <section>
+      <div class="wrap">
+        <h2>Entrance fees at the gate</h2>
+        <p class="small">{site.feesNote}</p>
+        <div class="fee-grid">
+          {tour.fees.map((id: string) => { const f = (site.fees as any)[id]; return (
+            <div class="fee"><h3>{f.name}</h3><ul>{f.items.map((i: any) => <li><span>{i.label}</span><strong>{formatIDR(i.price)}</strong></li>)}</ul></div>
+          ); })}
+        </div>
+        <p class="small">Other stops: <span class="todo">[TODO: entrance fee for the other stops]</span></p>
+      </div>
+    </section>
+  )}
+
   <section>
     <div class="wrap two">
       <div>
         <h2>What to wear and bring</h2>
         <ul class="ticks">{tour.bring.map((i: string) => <li>{i}</li>)}</ul>
-        <p><span class="todo">[TODO: {tour.bringTodo}]</span></p>
+        {tour.bringTodo && <p><span class="todo">[TODO: {tour.bringTodo}]</span></p>}
       </div>
       <div><h2>Practical info</h2><Practical /></div>
     </div>
