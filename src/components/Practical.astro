@@ -2,12 +2,13 @@
 import site from '../data/site.json';
 const p = site.practical;
 const rows = [
-  ['Car', 'Private car with A/C, up to 4 passengers plus luggage', p.carModel ? p.carModel : null, 'car model and number of seats'],
+  ['Car', p.carModel, null, 'car model'],
   ['Payment', p.payment, null, 'payment methods (cash IDR, bank transfer, other?)'],
   ['Deposit', p.deposit, null, 'deposit yes/no and amount'],
   ['Cancellation', p.cancellation, null, 'cancellation policy'],
   ['Entrance fees', p.entranceFees, null, 'entrance fees included or not (per tour)'],
   ['Child seat', p.childSeat, null, 'child seat available?'],
+  ['WhatsApp', 'Available 24 hours', null, ''],
   ['Pickup outside Amed', p.pickupOutsideAmed, null, 'pickup outside Amed, extra charge?'],
 ] as const;
 ---
@@ -15,7 +16,7 @@ const rows = [
   {rows.map(([k, v, extra, todo]) => (
     <>
       <dt>{k}</dt>
-      <dd>{v ?? <span class="todo">[TODO: {todo}]</span>}{k === 'Car' && p.carModel === null ? <> <span class="todo">[TODO: car model]</span></> : null}</dd>
+      <dd>{v ?? <span class="todo">[TODO: {todo}]</span>}</dd>
     </>
   ))}
 </dl>

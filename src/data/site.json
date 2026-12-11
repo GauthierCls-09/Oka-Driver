@@ -216,13 +216,13 @@
     "bothWays": "The price is the same in the other direction (for example Airport to Amed)."
   },
   "practical": {
-    "carModel": null,
-    "payment": null,
-    "deposit": null,
+    "carModel": "Toyota Avanza (2016), 7 seats, air conditioning, big space for luggage. Up to 4 passengers per booking.",
+    "payment": "Cash in IDR, cash in euro, or bank transfer.",
+    "deposit": "Sometimes yes, sometimes no. If yes, the deposit is IDR 100,000.",
     "cancellation": null,
     "entranceFees": "Not included in the tour. You pay at the gate, per person. See the list on each tour page. If you want me to include them, ask me.",
-    "childSeat": null,
-    "pickupOutsideAmed": null
+    "childSeat": "Sorry, I don't have a child seat.",
+    "pickupOutsideAmed": "Yes, it is possible, with no extra charge."
   },
   "tours": [
     {
@@ -261,19 +261,22 @@
         "Oka as your driver and guide",
         "Drinks",
         "Parking",
-        "Tips",
-        "Snorkel gear"
+        "Tips"
       ],
       "notIncluded": [
         "Entrance fees (see the list below)",
-        "Food"
+        "Food",
+        "Snorkel equipment (ask me if you want it included)"
       ],
       "bring": [
         "Swimwear",
         "Towel",
-        "Sun protection"
+        "Sun cream",
+        "Water shoes",
+        "Camera",
+        "Change of clothes"
       ],
-      "bringTodo": "Confirm with Oka: reef-safe sunscreen rule, water shoes, camera.",
+      "bringTodo": null,
       "tags": [
         "Snorkeling & sea"
       ],
@@ -343,10 +346,11 @@
       ],
       "bring": [
         "Comfortable shoes",
-        "Sun protection",
-        "Sarong: included in your Lempuyang ticket"
+        "Sarong: included in your Lempuyang ticket",
+        "Sun cream",
+        "Camera"
       ],
-      "bringTodo": "Lahangan Sweet and Tirta Gangga: is a sarong needed?",
+      "bringTodo": null,
       "tags": [
         "Temples",
         "Rice terraces",
@@ -421,10 +425,11 @@
       ],
       "bring": [
         "Comfortable shoes",
-        "Sun protection",
-        "Sarong: included in your Lempuyang ticket"
+        "Sarong: included in your Lempuyang ticket",
+        "Sun cream",
+        "Camera"
       ],
-      "bringTodo": "Lahangan Sweet and Tirta Gangga: is a sarong needed?",
+      "bringTodo": null,
       "tags": [
         "Water palaces",
         "Temples",
@@ -492,10 +497,11 @@
       ],
       "bring": [
         "Swimwear and towel",
-        "Sun protection",
-        "Sarong: included in your Lempuyang ticket"
+        "Sarong: included in your Lempuyang ticket",
+        "Sun cream",
+        "Camera"
       ],
-      "bringTodo": "Lahangan Sweet and Tirta Gangga: is a sarong needed?",
+      "bringTodo": null,
       "tags": [
         "Beach",
         "Water palaces",
@@ -554,8 +560,9 @@
       ],
       "bring": [
         "Comfortable shoes",
-        "Sun protection",
-        "Sarong: included in your Besakih ticket"
+        "Sarong: included in your Besakih ticket",
+        "Sun cream",
+        "Camera"
       ],
       "bringTodo": null,
       "tags": [
@@ -631,9 +638,24 @@
           "price": null
         },
         {
-          "name": "Waterfalls",
-          "price": null,
-          "todo": "Which waterfalls? Ask Oka."
+          "name": "Sekumpul Waterfall",
+          "price": null
+        },
+        {
+          "name": "Gitgit Waterfall",
+          "price": null
+        },
+        {
+          "name": "Tukad Cepung Waterfall",
+          "price": null
+        },
+        {
+          "name": "Kanto Lampo Waterfall",
+          "price": null
+        },
+        {
+          "name": "Tegenungan Waterfall",
+          "price": null
         },
         {
           "name": "Swim with dolphins at Lovina",
@@ -669,7 +691,7 @@
     },
     {
       "q": "How many people can come?",
-      "a": "Up to 4 passengers, with luggage. The car has A/C."
+      "a": "Up to 4 passengers, with luggage. The car is a Toyota Avanza (2016) with A/C and a big space for luggage."
     },
     {
       "q": "Is the price the same in the other direction?",
@@ -685,11 +707,11 @@
     },
     {
       "q": "How do I pay?",
-      "a": "[TODO: payment methods (cash IDR, bank transfer, other?)]"
+      "a": "Cash in IDR, cash in euro, or bank transfer."
     },
     {
       "q": "Do I need to pay a deposit?",
-      "a": "[TODO: deposit yes/no and how much]"
+      "a": "Sometimes yes, sometimes no. If yes, the deposit is IDR 100,000."
     },
     {
       "q": "What if I need to cancel?",
@@ -701,15 +723,27 @@
     },
     {
       "q": "Do you have a child seat?",
-      "a": "[TODO: child seat available? free or paid?]"
+      "a": "Sorry, I don't have a child seat."
     },
     {
       "q": "Can you pick me up outside Amed?",
-      "a": "[TODO: pickup outside Amed, extra charge?]"
+      "a": "Yes, it is possible, with no extra charge."
     },
     {
       "q": "How long does a tour last?",
       "a": "Tours start at 8 am. The length depends on you: if you want to stay longer at a place, we take more time."
+    },
+    {
+      "q": "Is there waiting time or an extra-hour charge?",
+      "a": "No. There is no waiting time and no extra-hour charge. Take the time you need at each place."
+    },
+    {
+      "q": "When can I message you?",
+      "a": "I am available 24 hours on WhatsApp."
+    },
+    {
+      "q": "Is snorkeling equipment included?",
+      "a": "No, it is not included. If you want it included, ask me."
     },
     {
       "q": "What is the price of a tour or an activity?",

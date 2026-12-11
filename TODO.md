@@ -8,10 +8,10 @@ Run `node scripts/list-todos.mjs` after a build to see them page by page.
 - [x] Tour durations: start 8 am, flexible (answered).
 - [x] Not included: entrance fees and food (answered). Still open: **entrance fees for the other stops** (Berina, Lontar Museum, Maha Gangga, Ujung, Bebandem, incense workshop, snorkel spots).
 - [x] (old) **What is not included** per tour (entrance fees? food? tips?) → `tours[].notIncluded`. Also check "Included" (only the snorkel gear and "Oka as your driver and guide" are listed).
-- [ ] **What to bring** per tour: confirm lists and sarong policy (provided or rented?).
-- [ ] **Waterfalls**: which ones? (Activities → Culture & nature.)
+- [x] What to bring and sarong: answered (sarong free with Lempuyang and Besakih tickets; not needed at Lahangan Sweet and Tirta Gangga).
+- [x] Waterfalls: Sekumpul, Gitgit, Tukad Cepung, Kanto Lampo, Tegenungan (answered).
 - [ ] **Activity prices**: all are "ask me" by design. Add numbers only if Oka wants them shown.
-- [ ] **Practical info** → `practical` in `site.json`: car model and seats, payment methods, deposit, cancellation policy, entrance fees, child seat, pickup outside Amed. Matching FAQ answers: edit the `faq` entries marked [TODO].
+- [x] Practical info answered: car (Toyota Avanza 2016), payment, deposit, child seat, pickup, waiting time, WhatsApp 24 h. Still open: **cancellation policy**.
 - [ ] **About Oka**: his own story (3 to 5 paragraphs).
 - [ ] Optional: email, Instagram, `sameAs` social links in JSON-LD.
 - [ ] Confirm region grouping of transfers (Tabanan is under South, Batur under Central, Sidemen / Padang Bai under East).
