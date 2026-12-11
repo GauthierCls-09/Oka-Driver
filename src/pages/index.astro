@@ -6,7 +6,6 @@ import PriceFinder from '../components/PriceFinder.astro';
 import TourCard from '../components/TourCard.astro';
 import Reviews from '../components/Reviews.astro';
 import Faq from '../components/Faq.astro';
-import MapCard from '../components/MapCard.astro';
 import BookingForm from '../components/BookingForm.astro';
 import site from '../data/site.json';
 import { generalMessage } from '../lib/wa';
@@ -94,13 +93,9 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
     </div>
   </section>
 
-  <section id="contact" aria-labelledby="contact-h">
+  <section id="contact" class="book-band">
     <div class="wrap">
-      <div class="cta-band" style="margin-bottom:2.5rem">
-        <div><h2 id="contact-h">Ready to go? Say hi on WhatsApp.</h2><p>{site.business.whatsappDisplay} · I answer questions about prices, dates and places.</p></div>
-        <WaButton text={generalMessage()} label="Chat on WhatsApp" />
-      </div>
-      <div class="two" style="align-items:start"><BookingForm /><MapCard /></div>
+      <div class="wrap-narrow"><BookingForm dark /></div>
     </div>
   </section>
 </Base>

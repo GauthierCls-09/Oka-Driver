@@ -31,6 +31,10 @@ export function activityMessage(name: string): string {
   return `Hi Oka! I'd like to do this activity: ${name}. Could you tell me the price? ${blanks(['Date', 'People', 'Pickup hotel'])}`;
 }
 
+export function activitiesMessage(names: string[]): string {
+  return `Hi Oka! I'd like to do these activities: ${names.join(', ')}. Could you tell me the prices? ${blanks(['Date', 'People', 'Pickup hotel'])}`;
+}
+
 export function generalMessage(): string {
   return `Hi Oka! I'd like to ask about a ride or a tour. ${blanks(['Date', 'People'])}`;
 }
