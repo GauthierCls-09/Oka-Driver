@@ -59,7 +59,7 @@ Wide, sharp, landscape photos (phone is fine, original size):
 ## G. Transfers
 
 28. Confirm the region grouping: Tabanan under South, Batur under Central, Sidemen and Padang Bai under East.
-29. Confirm all 14 prices and "same price in both directions", fuel, parking and tolls included, max 4 passengers.
+29. Confirm all 14 prices and "same price in both directions", fuel, parking and tolls included, max passengers (the car has 7 seats: is 7 the maximum?).
 
 ## H. Contact and business
 

@@ -215,11 +215,11 @@
       "Parking",
       "Tolls"
     ],
-    "car": "Private car, A/C, up to 4 passengers plus luggage",
+    "car": "Private Toyota Avanza, 7 seats, A/C, big luggage space",
     "bothWays": "The price is the same in the other direction (for example Airport to Amed)."
   },
   "practical": {
-    "carModel": "Toyota Avanza (2016), 7 seats, air conditioning, big space for luggage. Up to 4 passengers per booking.",
+    "carModel": "Toyota Avanza (2016), 7 seats, air conditioning, big space for luggage.",
     "payment": "Cash in IDR, cash in euro, or bank transfer.",
     "deposit": "Sometimes yes, sometimes no. If yes, the deposit is IDR 100,000.",
     "cancellation": null,
@@ -694,7 +694,7 @@
     },
     {
       "q": "How many people can come?",
-      "a": "Up to 4 passengers, with luggage. The car is a Toyota Avanza (2016) with A/C and a big space for luggage."
+      "a": "The car is a Toyota Avanza (2016) with 7 seats, A/C and a big space for luggage. Tell me how many people are coming when you book."
     },
     {
       "q": "Is the price the same in the other direction?",
