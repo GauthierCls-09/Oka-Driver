@@ -2,10 +2,11 @@
 import site from '../data/site.json';
 import { formatIDR } from '../lib/wa';
 import WaIcon from './WaIcon.astro';
+const { dark = false } = Astro.props;
 const label = 'Lempuyang Temple or Lahangan Sweet';
 ---
-<form class="finder" data-booking-form novalidate style="max-width:none">
-  <h2>Book in one message</h2>
+<form class:list={["finder", { dark }]} data-booking-form novalidate style="max-width:none">
+  <h2 id="contact-h">Book in one message</h2>
   <p>Fill this in. I turn it into a WhatsApp message. Nothing is stored on this website.</p>
   <div class="form-grid cols">
     <div><label for="bf-name">Your name</label><input id="bf-name" name="name" autocomplete="name" required /></div>

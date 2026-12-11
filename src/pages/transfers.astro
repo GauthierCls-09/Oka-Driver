@@ -1,11 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import PriceFinder from '../components/PriceFinder.astro';
-import WaButton from '../components/WaButton.astro';
 import Practical from '../components/Practical.astro';
 import Photo from '../components/Photo.astro';
 import site from '../data/site.json';
-import { formatIDR, transferMessage } from '../lib/wa';
+import { formatIDR } from '../lib/wa';
 const offers = site.transfers.map((t) => ({
   '@type': 'Offer', name: `Private transfer from Amed to ${t.name}`, price: t.price, priceCurrency: 'IDR',
   url: new URL('/transfers/', Astro.site).href,
@@ -34,17 +33,16 @@ const ld = [{
           <h3>{r}</h3>
           <table>
             <caption class="sr">Transfer prices from Amed to {r}</caption>
-            <thead><tr><th scope="col">Destination</th><th scope="col" class="num">Price per car</th><th scope="col" class="act"><span class="sr">Book</span></th></tr></thead>
+            <thead><tr><th scope="col">Destination</th><th scope="col" class="num">Price per car</th></tr></thead>
             <tbody>
               {site.transfers.filter((t) => t.region === r).map((t) => (
-                <tr><th scope="row" style="background:none;color:inherit;font-weight:400">{t.name}</th><td class="num">{formatIDR(t.price)}</td>
-                  <td class="act"><WaButton class="table-btn" label="Book" text={transferMessage({ name: t.name, price: t.price })} /></td></tr>
+                <tr><th scope="row" style="background:none;color:inherit;font-weight:400">{t.name}</th><td class="num">{formatIDR(t.price)}</td></tr>
               ))}
             </tbody>
           </table>
         </div>
       ))}
-      <p>Going somewhere else? <WaButton label="Other destination: ask me" text={transferMessage({})} /></p>
+      <p>Going somewhere else? Use the price finder at the top of the page, or message me and I tell you the price.</p>
     </div>
   </section>
   <section aria-labelledby="inc-h">
