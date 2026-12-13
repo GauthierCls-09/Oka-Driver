@@ -24,7 +24,7 @@ Run `node scripts/list-todos.mjs` after a build to see them page by page.
 ## Photos needed (grey placeholders on the site)
 oka-portrait (hero and About), amed-coast, car, snorkel-jemeluk, snorkel-lipah, shipwreck, berina-terraces, lempuyang, lahangan-sweet, lontar-museum, maha-gangga, tirta-gangga, incense, ujung, virgin-beach, bebandem, besakih, and one photo per activity (currently one shared placeholder).
 The hero uses a wide photo of Oka with two guests until a better portrait exists.
-- [ ] **Guest consent** for the 5 photos that show guests (one with a child).
+- [ ] **Guest consent** for the 5 photos that show guests (the photo with the child was removed; the new Tirta Gangga photo has the child covered).
 - [ ] Optional static map image of Amed.
 
 ## Technical

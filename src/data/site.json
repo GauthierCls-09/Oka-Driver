@@ -25,10 +25,6 @@
       "file": "coffee-tasting-oka.jpg",
       "alt": "Oka laughing with a guest over a Balinese coffee and tea tasting"
     },
-    "tirta-gangga-cafe": {
-      "file": "tirta-gangga-cafe-group.jpg",
-      "alt": "Oka with a family of guests at the café in the Tirta Gangga water garden"
-    },
     "guests-garden": {
       "file": "guests-garden-rain-portrait.jpg",
       "alt": "Oka standing between two smiling guests in a green garden in the rain"
@@ -108,6 +104,10 @@
     "activities": {
       "file": null,
       "needed": "One photo per activity (see list in TODO.md)"
+    },
+    "tirta-gangga-selfie": {
+      "file": "tirta-gangga-cafe-selfie.jpg",
+      "alt": "Oka and a family of guests smiling together at the Isen café in the Tirta Gangga water garden"
     }
   },
   "trust": [
@@ -294,8 +294,7 @@
         "lempuyang",
         "lontar-museum",
         "maha-gangga",
-        "tirta-gangga",
-        "tirta-gangga-cafe"
+        "tirta-gangga"
       ],
       "stops": [
         {
@@ -521,7 +520,7 @@
       "slug": "mother-temple-tour",
       "name": "Mother Temple Tour",
       "short": "Tirta Gangga, rice terraces and Besakih, the Mother Temple.",
-      "photo": "tirta-gangga-cafe",
+      "photo": "tirta-gangga-selfie",
       "gallery": [
         "tirta-gangga",
         "bebandem",

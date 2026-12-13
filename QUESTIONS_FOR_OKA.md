@@ -49,7 +49,7 @@ Wide, sharp, landscape photos (phone is fine, original size):
 - Tirta Gangga, Ujung Water Palace, Virgin Beach, Bebandem, Besakih
 - Incense-making workshop
 - One photo per activity on the Activities page
-- Guest consent: confirm the guests in the 5 photos already supplied (one with a child) agreed to be on the website.
+- Guest consent: confirm the guests in the 5 photos on the site (the child is hidden behind a heart in the Tirta Gangga photo) agreed to be on the website.
 
 ## F. Map
 
