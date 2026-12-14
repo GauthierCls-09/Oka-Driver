@@ -364,7 +364,6 @@ body{padding-bottom:0!important}
 .book-band::after{width:11rem;height:11rem;right:6%;bottom:2rem;border:2px solid rgba(59,42,32,.18)}
 .book-band .wrap{position:relative;z-index:1}
 .bubble{position:relative;background:linear-gradient(160deg,#4a362a,#3b2a20 60%);border-radius:2.2rem;padding:clamp(1.4rem,4vw,2.6rem);box-shadow:0 30px 60px -20px rgba(59,42,32,.55),0 0 0 1px rgba(255,255,255,.06) inset}
-.bubble::after{content:"";position:absolute;left:3rem;bottom:-1.4rem;width:2.6rem;height:2.6rem;background:#3b2a20;border-radius:0 0 1.6rem 0;transform:skewX(-20deg) rotate(0deg);clip-path:polygon(0 0,100% 0,100% 100%)}
 
 /* Home: concise coverage + compact trust bar */
 .coverage{padding-block:2rem 1.5rem}
