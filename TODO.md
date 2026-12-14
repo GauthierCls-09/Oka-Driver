@@ -20,7 +20,6 @@ Run `node scripts/list-todos.mjs` after a build to see the [TODO] notes that are
 ## 3. Answers needed from Oka
 - [ ] **Maximum number of passengers.** The car has 7 seats, the original brief said 4.
 - [ ] **Entrance fees for the other stops:** Berina, Lontar Museum, Maha Gangga, Ujung, Bebandem, incense workshop, snorkel spots. (Visible [TODO] on 4 tour pages.)
-- [ ] **West-coast transfers.** The price list still has Canggu / Uluwatu, Tabanan, Pemuteran and Gilimanuk, but the site says "all around Bali, except the west coast". Remove them, or ask Oka whether he really drives there.
 - [ ] **Confirm "no waiting time and no extra-hour charge"** is what Oka means.
 - [ ] **Booking changes.** Cancellation is answered (no penalties). Can guests change the date or time?
 - [ ] **Confirm the region grouping** of transfers (Tabanan under South, Batur under Central, Sidemen / Padang Bai under East).
