@@ -5,7 +5,6 @@ import WaButton from '../components/WaButton.astro';
 import PriceFinder from '../components/PriceFinder.astro';
 import TourCard from '../components/TourCard.astro';
 import Reviews from '../components/Reviews.astro';
-import Faq from '../components/Faq.astro';
 import BookingForm from '../components/BookingForm.astro';
 import site from '../data/site.json';
 import { generalMessage } from '../lib/wa';
@@ -84,19 +83,6 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
     </div>
   </section>
 
-  <section aria-labelledby="about-h">
-    <div class="wrap two">
-      <div class="photo"><Photo name="oka-coffee" /></div>
-      <div>
-        <p class="eyebrow">Meet your driver</p>
-        <h2 id="about-h">A driver who loves to explain</h2>
-        <p class="lead" style="margin-bottom:1rem">I am Balinese, from Amed, and I have been driving guests since 2019.</p>
-        <p>I like it when you ask "why?" Why this offering? Why this temple gate? I will tell you the story.</p>
-        <a class="btn btn-line" href="/about/">Read my story</a>
-      </div>
-    </div>
-  </section>
-
   <section class="alt" aria-labelledby="act-h">
     <div class="wrap two">
       <div>
@@ -110,14 +96,6 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
   </section>
 
   <Reviews />
-
-  <section class="alt" aria-labelledby="faq-h">
-    <div class="wrap prose">
-      <p class="eyebrow">FAQ</p><h2 id="faq-h">Quick answers</h2>
-      <Faq limit={6} />
-      <p><a href="/contact/">More questions and answers</a></p>
-    </div>
-  </section>
 
   <section id="contact" class="book-band">
     <div class="wrap">
