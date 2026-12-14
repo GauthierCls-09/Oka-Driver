@@ -1,39 +1,47 @@
-# TODO (every visible [TODO] on the site)
+# TODO: everything still open
 
-Run `node scripts/list-todos.mjs` after a build to see them page by page.
+Run `node scripts/list-todos.mjs` after a build to see the [TODO] notes that are visible on the site, page by page.
 
-## Needed from Oka
-- [ ] **Real reviews** with Google / TripAdvisor links → `reviews` in `site.json`. The reviews section shows a TODO until then. The trust bar says "Real reviews", so add them before launch.
-- [ ] **Tour prices** (5 tours) → `tours[].price`. Until then: "Ask me for the price".
-- [x] Tour durations: start 8 am, flexible (answered).
-- [x] Not included: entrance fees and food (answered). Still open: **entrance fees for the other stops** (Berina, Lontar Museum, Maha Gangga, Ujung, Bebandem, incense workshop, snorkel spots).
-- [x] (old) **What is not included** per tour (entrance fees? food? tips?) → `tours[].notIncluded`. Also check "Included" (only the snorkel gear and "Oka as your driver and guide" are listed).
-- [x] What to bring and sarong: answered (sarong free with Lempuyang and Besakih tickets; not needed at Lahangan Sweet and Tirta Gangga).
-- [x] Waterfalls: Sekumpul, Gitgit, Tukad Cepung, Kanto Lampo, Tegenungan (answered).
-- [ ] **Activity prices**: all are "ask me" by design. Add numbers only if Oka wants them shown.
-- [x] Practical info answered: car (Toyota Avanza 2016), payment, deposit, child seat, pickup, waiting time, WhatsApp 24 h. Cancellation: answered (no penalties). Still open: the **maximum number of passengers** (car has 7 seats; the original brief said 4).
-- [x] About Oka: his story added (confirmed: first-born and only boy).
-- [x] Email and Instagram added. Still open: Facebook page link (only the name "Oka Prayoga" is shown).
-- [ ] Confirm region grouping of transfers (Tabanan is under South, Batur under Central, Sidemen / Padang Bai under East).
+## 1. Before launch (blocking)
+- [ ] **Real reviews.** Paste the latest Google reviews (author, date, stars, exact text) into `reviews` in `src/data/site.json`. The "What guests say" section is empty until then, and the trust bar says "Real reviews".
+- [ ] **Domain name.** Set `SITE_URL` in Vercel (sitemap, robots, canonical links and Open Graph all use `https://example.com` until then).
+- [ ] **Tour prices.** The 5 tours show "Ask me for the price". Add `tours[].price` only if Oka wants prices shown.
+- [ ] **Delete old Vercel deployments** (they may still serve the unblurred photos from older commits).
+- [ ] **Re-run Lighthouse** (mobile) on all pages now that real photos are in. Last run was before the photos.
 
-## Map (tours pages)
-- [ ] **Confirm pin positions.** Verified from public sources: Tirta Gangga, Ujung Water Palace, Besakih, Virgin Beach. **Approximate (shown as "Approximate location")**: Amed hub, Jemeluk, Lipah, Japanese Shipwreck (Banyuning), Berina Rice Terrace, Lempuyang (sources differ by 1 to 2 km), Lahangan Sweet, Lontar Museum, Maha Gangga Valley, Bebandem terraces. Fix them in `src/data/site.json` under `map.places` (`lat`, `lng`) and set `"approx": false`.
-- [ ] **Incense-making workshop**: location not known, so it has no pin (`map.places.incense`).
-- [ ] Map tiles come from OpenStreetMap (free, with attribution). The visitor's IP is seen by OpenStreetMap, but no cookies are set. If traffic grows, switch to a paid tile provider in `src/scripts/map.ts`.
+## 2. Payment link (new, to decide)
+- [ ] **Add a payment link to the website?** The site has no payment today ("No payment on this website"). Oka accepts cash (IDR or euro) and bank transfer, and sometimes asks for a deposit of IDR 100,000.
+  - Decide with Oka: deposit only, or full payment? One link for all, or one per tour/transfer?
+  - Options: a hosted payment link (Stripe, PayPal.me, Wise, or an Indonesian provider such as Xendit or Midtrans), or simply showing his bank transfer details.
+  - What I need: which provider Oka has or wants, and the link. Fees and payout in Indonesia must be checked by Oka.
+  - Privacy: use a plain link that opens the provider's page. No embedded checkout script, so the site stays free of cookies and trackers.
+  - Then update the wording "No account, no payment on this website" and the FAQ "How do I pay?".
 
-## Photos needed (grey placeholders on the site)
-Added from Oka: portrait, car, Tirta Empul (2), Taman Beji, rafting, ATV, 5 waterfalls (Sekumpul, Gitgit, Tukad Cepung, Kanto Lampo, Tegenungan), Batur sunrise, Agung summit, Virgin Beach, incense workshop, Lempuyang gates, Tirta Gangga (2), and one dusk view.
-Still missing: amed-coast, lahangan-sweet (the dusk view is used provisionally), lontar-museum, maha-gangga, and photos for Tenganan details. 
-- [ ] **Check the dusk photo** shown for "Sunrise or sunset at Lahangan Sweet": is it really Lahangan Sweet?
-- [x] Taman Beji confirmed.
-- [x] Photo rights confirmed OK: several photos look like they come from the internet (waterfalls, Tirta Empul, Batur sunrise, Tirta Gangga). Confirm Oka owns them or has permission.
-- [x] Children's faces blurred (Lempuyang, Tirta Empul) and the car licence plate blurred. Guest consent: confirmed (see below).
-- [x] **Guest consent**: guests agreed to have their photos on the website (confirmed by the owner). Children's faces stay blurred or covered.
-- [x] Static map image: done (Bali map with Oka Home pin, links to Google Maps).
+## 3. Answers needed from Oka
+- [ ] **Maximum number of passengers.** The car has 7 seats, the original brief said 4.
+- [ ] **Entrance fees for the other stops:** Berina, Lontar Museum, Maha Gangga, Ujung, Bebandem, incense workshop, snorkel spots. (Visible [TODO] on 4 tour pages.)
+- [ ] **West-coast transfers.** The price list still has Canggu / Uluwatu, Tabanan, Pemuteran and Gilimanuk, but the site says "all around Bali, except the west coast". Remove them, or ask Oka whether he really drives there.
+- [ ] **Confirm "no waiting time and no extra-hour charge"** is what Oka means.
+- [ ] **Booking changes.** Cancellation is answered (no penalties). Can guests change the date or time?
+- [ ] **Confirm the region grouping** of transfers (Tabanan under South, Batur under Central, Sidemen / Padang Bai under East).
+- [ ] **Activity prices.** All are "ask me" by design. Add numbers only if Oka wants them shown.
+- [ ] **Business name** for the footer and which second language comes first (French or German).
 
-## Technical
-- [ ] Set the real domain: `SITE_URL` when building (sitemap, robots, canonical, Open Graph all use `https://example.com` until then).
-- [ ] Which language comes first (French or German)?
-- [ ] Re-run Lighthouse after real photos are added.
+## 4. Map (tour pages)
+- [ ] **Confirm pin positions** (visible [TODO] on the tour pages). Approximate: Amed hub, Jemeluk, Lipah, Japanese Shipwreck, Berina, Lempuyang, Lahangan Sweet, Lontar Museum, Maha Gangga, Bebandem. Fix `map.places` in `src/data/site.json` (`lat`, `lng`, `"approx": false`).
+- [ ] **Incense workshop:** location unknown, so no pin.
+- [ ] **Contact page map is a Google Maps screenshot.** Google's terms usually do not allow reuse. Replace it with an OpenStreetMap-based image (with credit) before launch, or accept the risk.
+- [ ] Map tiles on the tour pages come from OpenStreetMap. If traffic grows, switch to a paid tile provider in `src/scripts/map.ts`.
 
-**Photos received but not placed (location unconfirmed, waiting for the owner):** a mirror-water gate with stairs and a man in a sarong, a rice-terrace view under a thatch roof, a rice-field hut, a diver at a coral-covered wreck, and a snorkeler with a sea turtle.
+## 5. Photos
+- [ ] **Missing photos (grey placeholders):** Amed coast, Lontar Museum, Maha Gangga Valley, Uluwatu (for the Uluwatu activity), Tenganan details.
+- [ ] **Lahangan Sweet:** is the dusk photo really Lahangan Sweet? (used provisionally)
+- [ ] **Five photos received but not placed** (location unknown): mirror-water gate with stairs and a man in a sarong, rice terraces under a thatch roof, rice field with a hut, diver at a coral-covered wreck, snorkeler with a sea turtle.
+- [ ] **Kecak photo:** it looks like Uluwatu and is used there. Confirm the place.
+- [ ] **Photo rights:** several photos look like they come from the internet. The owner confirmed rights are OK. Keep that confirmation on file.
+
+## 6. Done recently (for reference)
+- Photos: 25+ added with correct names. Children's faces blurred or covered, licence plate blurred. Guest consent confirmed.
+- Content: practical info, entrance fees, what to bring, cancellation (no penalties), Oka's story, email, Instagram and Facebook links.
+- Design: new home page (quick menu, coverage section, tours vs activities, brown booking form), About page with the portrait beside the text, grammar and spelling pass (US English).
+- Git: history purged twice (old unblurred photos). GitHub may still hold the old commits until it cleans them up. Ask GitHub Support if needed.
