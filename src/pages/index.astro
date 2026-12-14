@@ -21,7 +21,7 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
     <div class="wrap hero-inner">
       <h1 id="hero-h">Welcome to <em>East Bali</em></h1>
       <div class="hero-side">
-        <p class="sub">Hi, I'm Oka, a local driver from Amed. I take you anywhere in Bali, and I tell you the stories behind what you see.</p>
+        <p class="sub">Hi, I'm Oka, a local driver from Amed. I drive you around Bali, except the west coast, and I tell you the stories behind what you see.</p>
         <div class="actions">
           <WaButton variant="dark" text={generalMessage()} label="Chat with me" />
           <a class="btn btn-glass" href="/east-bali-tours/">See the tours</a>
@@ -29,6 +29,32 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
       </div>
     </div>
   </section>
+  <nav class="quick-menu" aria-label="Quick menu"><div class="wrap"><ul>
+    <li><a href="/about/"><strong>About Oka</strong><span>My story</span></a></li>
+    <li><a href="/transfers/"><strong>Transfers</strong><span>Prices from Amed</span></a></li>
+    <li><a href="/east-bali-tours/"><strong>East Bali tours</strong><span>5 day tours</span></a></li>
+    <li><a href="/activities/"><strong>Activities</strong><span>Across Bali</span></a></li>
+    <li><a href="/contact/"><strong>FAQ &amp; contact</strong><span>Ask me anything</span></a></li>
+  </ul></div></nav>
+
+  <section class="coverage" aria-labelledby="cov-h">
+    <div class="wrap two">
+      <div>
+        <p class="eyebrow">Where I drive</p>
+        <h2 id="cov-h">All around Bali, except the west coast</h2>
+        <p class="lead">I take you to Denpasar, the centre, the north and the east coast. I pick you up easily from the airport, and I am your guide for all your journeys.</p>
+        <p>As a local, I can also recommend nice restaurants, bars, hotels and all kinds of activities.</p>
+      </div>
+      <ul class="ticks">
+        <li>Airport and Denpasar</li>
+        <li>Central Bali</li>
+        <li>North Bali</li>
+        <li>The whole east coast</li>
+        <li>My tips for restaurants, bars, hotels and activities</li>
+      </ul>
+    </div>
+  </section>
+
   <div class="wrap finder-pull only-lg"><PriceFinder id="hero" wide /></div>
 
   <div class="trust"><div class="wrap"><ul aria-label="Why guests choose me">{site.trust.map((t) => <li>{t}</li>)}</ul></div></div>
