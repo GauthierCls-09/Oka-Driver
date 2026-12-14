@@ -37,30 +37,20 @@ const teaser = site.activityThemes.flatMap((t) => t.items).filter((a: any) => a.
   </ul></div></nav>
 
   <section class="coverage" aria-labelledby="cov-h">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">Where I drive</p>
-        <h2 id="cov-h">All around Bali, except the west coast</h2>
-        <p class="lead">I take you to Denpasar, the centre, the north and the east coast. I pick you up easily from the airport, and I am your guide for all your journeys.</p>
-        <p>As a local, I can also recommend nice restaurants, bars, hotels and all kinds of activities.</p>
-      </div>
-      <ul class="ticks">
-        <li>Airport and Denpasar</li>
-        <li>Central Bali</li>
-        <li>North Bali</li>
-        <li>The whole east coast</li>
-        <li>My tips for restaurants, bars, hotels and activities</li>
-      </ul>
+    <div class="wrap">
+      <h2 id="cov-h">All around Bali, except the west coast</h2>
+      <p class="lead">Airport pickups, transfers and tours. I also share my tips for restaurants, bars and hotels.</p>
+      <ul class="area-chips" aria-label="Areas I drive"><li>Airport &amp; Denpasar</li><li>Central Bali</li><li>North Bali</li><li>East coast</li></ul>
     </div>
   </section>
 
   <div class="wrap finder-pull only-lg"><PriceFinder id="hero" wide /></div>
 
-  <div class="trust"><div class="wrap"><ul aria-label="Why guests choose me">{site.trust.map((t) => <li>{t}</li>)}</ul></div></div>
-
   <section class="only-sm" id="prices" aria-label="Transfer price finder" style="padding-block:2rem 0">
     <div class="wrap"><PriceFinder id="home" /></div>
   </section>
+
+  <div class="trust"><div class="wrap"><ul aria-label="Why guests choose me">{site.trust.map((t) => <li>{t}</li>)}</ul></div></div>
 
   <section aria-labelledby="how-h">
     <div class="wrap">
