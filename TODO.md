@@ -23,7 +23,7 @@ Run `node scripts/list-todos.mjs` after a build to see them page by page.
 
 ## Photos needed (grey placeholders on the site)
 Added from Oka: portrait, car, Tirta Empul (2), Taman Beji, rafting, ATV, 5 waterfalls (Sekumpul, Gitgit, Tukad Cepung, Kanto Lampo, Tegenungan), Batur sunrise, Agung summit, Virgin Beach, incense workshop, Lempuyang gates, Tirta Gangga (2), and one dusk view.
-Still missing: amed-coast, lahangan-sweet (the dusk view is used provisionally), lontar-museum, maha-gangga, and photos for Uluwatu, Tenganan details. Kecak photo: confirm which temple it shows (Uluwatu or Tanah Lot).
+Still missing: amed-coast, lahangan-sweet (the dusk view is used provisionally), lontar-museum, maha-gangga, and photos for Uluwatu (the Kecak photo is used for Tanah Lot as you labelled it), Tenganan details. Kecak photo: confirm which temple it shows (Uluwatu or Tanah Lot).
 - [ ] **Check the dusk photo** shown for "Sunrise or sunset at Lahangan Sweet": is it really Lahangan Sweet?
 - [x] Taman Beji confirmed.
 - [x] Photo rights confirmed OK: several photos look like they come from the internet (waterfalls, Tirta Empul, Batur sunrise, Tirta Gangga). Confirm Oka owns them or has permission.
