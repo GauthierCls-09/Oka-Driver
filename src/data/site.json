@@ -50,16 +50,16 @@
       "alt": "A small Balinese shrine covered in coral underwater at the Jemeluk underwater temple"
     },
     "snorkel-lipah": {
-      "file": null,
-      "needed": "Lipah Coral Garden: coral and fish"
+      "file": "lipah-coral-reef.jpg",
+      "alt": "Colourful coral reef with small blue fish at Lipah"
     },
     "shipwreck": {
-      "file": null,
-      "needed": "Japanese Shipwreck at Banyuning"
+      "file": "japanese-shipwreck.jpg",
+      "alt": "A freediver swimming through a coral-covered shipwreck"
     },
     "berina-terraces": {
-      "file": null,
-      "needed": "Berina Rice Terrace, green and wide"
+      "file": "berina-rice-terrace.jpg",
+      "alt": "View over green and golden rice terraces and forested hills from a wooden pavilion at Berina"
     },
     "lempuyang": {
       "file": "lempuyang-gates.jpg",
@@ -94,8 +94,8 @@
       "alt": "Virgin Beach with white sand, turquoise water and rows of colourful umbrellas and sun loungers"
     },
     "bebandem": {
-      "file": null,
-      "needed": "Bebandem rice terraces"
+      "file": "bebandem-rice-terrace.jpg",
+      "alt": "Rice terraces with palm trees and a small field hut at Bebandem"
     },
     "besakih": {
       "file": "besakih-mother-temple.jpg",
@@ -164,6 +164,26 @@
     "besakih-stairs": {
       "file": "besakih-temple-stairs.jpg",
       "alt": "Two guests in sarongs embracing at the foot of the dragon-guarded stairway at Besakih temple"
+    },
+    "ulun-danu": {
+      "file": "ulun-danu-beratan-temple.jpg",
+      "alt": "The multi-roofed meru shrine of Ulun Danu Beratan temple on the lake, with red flowers in the foreground"
+    },
+    "tanah-lot": {
+      "file": "tanah-lot-temple-sunset.jpg",
+      "alt": "Tanah Lot temple on its rock in the sea at sunset, with visitors on the beach"
+    },
+    "tenganan": {
+      "file": "tenganan-traditional-village.jpg",
+      "alt": "Thatched pavilions and bamboo cages along the stone path of Tenganan village"
+    },
+    "dolphins": {
+      "file": "lovina-dolphins.jpg",
+      "alt": "A swimmer in the water by an outrigger boat with dolphins surfacing nearby at Lovina"
+    },
+    "kecak": {
+      "file": "kecak-dance.jpg",
+      "alt": "Kecak dance performers in black and white checked cloth around two dancers at sunset by the sea"
     }
   },
   "trust": [
@@ -679,15 +699,14 @@
         },
         {
           "name": "Ulun Danu Beratan Temple",
-          "price": null
+          "price": null,
+          "photo": "ulun-danu"
         },
         {
-          "name": "Full day Uluwatu Temple with Kecak dance",
-          "price": null
-        },
-        {
-          "name": "Sunset at Tanah Lot Temple with Kecak dance",
-          "price": null
+          "name": "Full day Uluwatu Temple and sunset at Tanah Lot Temple with Kecak dance",
+          "price": null,
+          "photo": "tanah-lot",
+          "photo2": "kecak"
         }
       ]
     },
@@ -697,7 +716,8 @@
       "items": [
         {
           "name": "Tenganan traditional village",
-          "price": null
+          "price": null,
+          "photo": "tenganan"
         },
         {
           "name": "Swing at Tegallalang rice terrace",
@@ -730,7 +750,8 @@
         },
         {
           "name": "Swim with dolphins at Lovina",
-          "price": null
+          "price": null,
+          "photo": "dolphins"
         }
       ]
     },
