@@ -20,7 +20,7 @@ For each of the 5 tours (Snorkeling, Amlapura, Mother Temple, Ujung Water Palace
 
 11. Car: model, year, number of seats, air conditioning, space for luggage.
 12. Payment: cash IDR, bank transfer, card, other?
-13. Deposit: yes or no? How much?
+13. ~~Deposit: yes or no? How much?~~ Answered: no deposit needed.
 14. ~~Cancellation policy~~ Answered: no penalties for cancellations. (Still open: changes to a booking.)
 15. Child seat: available? Free or paid?
 16. Pickup outside Amed: possible? Extra charge?

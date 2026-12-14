@@ -301,7 +301,7 @@
   "practical": {
     "carModel": "Toyota Avanza (2016), 7 seats, air conditioning, big space for luggage.",
     "payment": "Cash in IDR, cash in euro, or bank transfer.",
-    "deposit": "Sometimes yes, sometimes no. If yes, the deposit is IDR 100,000.",
+    "deposit": "No deposit is needed.",
     "cancellation": "There are no penalties for cancellations.",
     "entranceFees": "Never included in the price. You pay at the gate, per person. See the list on each tour page.",
     "changes": "Yes, you can change the date or time. I will contact you 2 days before the transfer or tour to organize everything.",
@@ -815,7 +815,7 @@
     },
     {
       "q": "Do I need to pay a deposit?",
-      "a": "Sometimes yes, sometimes no. If yes, the deposit is IDR 100,000."
+      "a": "No. You do not need to pay a deposit."
     },
     {
       "q": "Can I change the date or time?",

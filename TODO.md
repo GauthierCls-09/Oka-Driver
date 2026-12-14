@@ -10,8 +10,8 @@ Run `node scripts/list-todos.mjs` after a build to see the [TODO] notes that are
 - [ ] **Re-run Lighthouse** (mobile) on all pages now that real photos are in. Last run was before the photos.
 
 ## 2. Payment link (new, to decide)
-- [ ] **Add a payment link to the website?** The site has no payment today ("No payment on this website"). Oka accepts cash (IDR or euro) and bank transfer, and sometimes asks for a deposit of IDR 100,000.
-  - Decide with Oka: deposit only, or full payment? One link for all, or one per tour/transfer?
+- [ ] **Add a payment link to the website?** The site has no payment today ("No payment on this website"). Oka accepts cash (IDR or euro) and bank transfer, and asks for no deposit.
+  - Decide with Oka: full payment only (no deposit is needed today)? One link for all, or one per tour/transfer?
   - Options: a hosted payment link (Stripe, PayPal.me, Wise, or an Indonesian provider such as Xendit or Midtrans), or simply showing his bank transfer details.
   - What I need: which provider Oka has or wants, and the link. Fees and payout in Indonesia must be checked by Oka.
   - Privacy: use a plain link that opens the provider's page. No embedded checkout script, so the site stays free of cookies and trackers.
