@@ -53,8 +53,8 @@ Wide, sharp, landscape photos (phone is fine, original size):
 
 ## F. Map
 
-26. Check the pin places on the map (the site shows "Approximate location" for these): Amed hub, Jemeluk, Lipah, Japanese shipwreck, Berina terraces, Lempuyang, Lahangan Sweet, Lontar museum, Maha Gangga, Bebandem. Send a Google Maps link for each one if possible.
-27. Where is the incense-making workshop? (No pin yet.)
+26. ~~Check the pin places on the map (the site shows "Approximate location" for these): Amed hub, Jemeluk, Lipah, Japanese shipwreck, Berina terraces, Lempuyang, Lahangan Sweet, Lontar museum, Maha Gangga, Bebandem. Send a Google Maps link for each one if possible.~~ No longer needed: the tour map was removed.
+27. ~~Where is the incense-making workshop? (No pin yet.)~~ No longer needed.
 
 ## G. Transfers
 

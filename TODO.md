@@ -24,10 +24,7 @@ Run `node scripts/list-todos.mjs` after a build to see the [TODO] notes that are
 - [ ] **Activity prices.** All are "ask me" by design. Add numbers only if Oka wants them shown.
 - [ ] **Business name** for the footer and which second language comes first (French or German).
 
-## 4. Map (tour pages)
-- [ ] **Confirm pin positions** (visible [TODO] on the tour pages). Approximate: Amed hub, Jemeluk, Lipah, Japanese Shipwreck, Berina, Lempuyang, Lahangan Sweet, Lontar Museum, Maha Gangga, Bebandem. Fix `map.places` in `src/data/site.json` (`lat`, `lng`, `"approx": false`).
-- [ ] **Incense workshop:** location unknown, so no pin.
-- [ ] Map tiles on the tour pages come from OpenStreetMap. If traffic grows, switch to a paid tile provider in `src/scripts/map.ts`.
+## 4. Other
 
 ## 5. Photos
 - [ ] **Missing photos (grey placeholders):** Amed coast, Lontar Museum, Maha Gangga Valley, Uluwatu (for the Uluwatu activity), Tenganan details.
@@ -39,5 +36,6 @@ Run `node scripts/list-todos.mjs` after a build to see the [TODO] notes that are
 ## 6. Done recently (for reference)
 - Photos: 25+ added with correct names. Children's faces blurred or covered, licence plate blurred. Guest consent confirmed.
 - Content: practical info, entrance fees, what to bring, cancellation (no penalties), Oka's story, email, Instagram and Facebook links.
+- Tour map removed (it did not work). Google Maps screenshot removed from Contact (a link to Google Maps stays).
 - Design: new home page (quick menu, coverage section, tours vs activities, brown booking form), About page with the portrait beside the text, grammar and spelling pass (US English).
 - Git: history purged twice (old unblurred photos). GitHub may still hold the old commits until it cleans them up. Ask GitHub Support if needed.

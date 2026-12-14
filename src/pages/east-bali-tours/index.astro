@@ -1,7 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
 import TourCard from '../../components/TourCard.astro';
-import TourMap from '../../components/TourMap.astro';
 import Practical from '../../components/Practical.astro';
 import site from '../../data/site.json';
 ---
@@ -21,14 +20,9 @@ import site from '../../data/site.json';
     <div class="wrap wrap-wide">
       <h2 class="sr">All tours</h2>
       <p class="count" aria-live="polite"><strong data-count>{site.tours.length} tours</strong> · starting from Amed</p>
-      <div class="tours-split">
-        <div class="tours-list">{site.tours.map((t, i) => <TourCard tour={t} eager={i === 0} showMapButton />)}</div>
-        <aside class="tours-map" aria-label="Map"><TourMap mode="overview" class="fill" /></aside>
-      </div>
+      <div class="tours-list">{site.tours.map((t, i) => <TourCard tour={t} eager={i === 0} />)}</div>
     </div>
-    <button type="button" class="map-toggle btn btn-dark" aria-pressed="false">
-      <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2a6 6 0 0 0-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 0 0-6-6Zm0 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z" fill="currentColor"/></svg><span>Show map</span></button>
   </section>
   <section class="alt"><div class="wrap prose"><h2>Good to know</h2><Practical /></div></section>
-  <script>import '../../scripts/map.ts';</script>
+  <script>import '../../scripts/filters.ts';</script>
 </Base>
