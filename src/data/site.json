@@ -189,10 +189,6 @@
     "tegallalang": {
       "file": "tegallalang-rice-terrace-swing.jpg",
       "alt": "A woman in a flowing blue dress on a swing above the green Tegallalang rice terraces"
-    },
-    "bali-map": {
-      "file": "map-bali-oka-home.png",
-      "alt": "Map of Bali with a pin on the east coast marking Oka's home in Lean village, near Amed"
     }
   },
   "trust": [
@@ -307,7 +303,8 @@
     "payment": "Cash in IDR, cash in euro, or bank transfer.",
     "deposit": "Sometimes yes, sometimes no. If yes, the deposit is IDR 100,000.",
     "cancellation": "There are no penalties for cancellations.",
-    "entranceFees": "Not included in the tour. You pay at the gate, per person. See the list on each tour page. If you want me to include them, ask me.",
+    "entranceFees": "Never included in the price. You pay at the gate, per person. See the list on each tour page.",
+    "changes": "Yes, you can change the date or time. I will contact you 2 days before the transfer or tour to organize everything.",
     "childSeat": "Sorry, I don't have a child seat.",
     "pickupOutsideAmed": "Yes, it is possible, with no extra charge."
   },
@@ -821,12 +818,16 @@
       "a": "Sometimes yes, sometimes no. If yes, the deposit is IDR 100,000."
     },
     {
+      "q": "Can I change the date or time?",
+      "a": "Yes. You can change the date or time. I will contact you 2 days before your transfer or tour to organize everything."
+    },
+    {
       "q": "What if I need to cancel?",
       "a": "There are no penalties for cancellations."
     },
     {
       "q": "Are entrance fees included in the tours?",
-      "a": "No. Entrance fees and food are not included. Drinks, tips and parking are included. You pay entrance fees at the gate, per person. Lempuyang: IDR 50,000 for the shuttle plus IDR 75,000 for the ticket (sarong included). Lahangan Sweet: IDR 100,000 (shuttle included). Tirta Gangga: IDR 90,000 (swimming included). Besakih: IDR 150,000 (sarong, shuttle and a local guide included). Virgin Beach: IDR 20,000. If you want me to include the fees in your price, ask me."
+      "a": "No. Entrance fees and food are not included. Drinks, tips and parking are included. You pay entrance fees at the gate, per person. Lempuyang: IDR 50,000 for the shuttle plus IDR 75,000 for the ticket (sarong included). Lahangan Sweet: IDR 100,000 (shuttle included). Tirta Gangga: IDR 90,000 (swimming included). Besakih: IDR 150,000 (sarong, shuttle and a local guide included). Virgin Beach: IDR 20,000."
     },
     {
       "q": "Do you have a child seat?",
@@ -1012,7 +1013,7 @@
       ]
     }
   },
-  "feesNote": "Prices are per person, paid at the gate. Entrance fees are not included in the tour. If you want me to include them, ask me.",
+  "feesNote": "Prices are per person, paid at the gate. Entrance fees are never included in the price.",
   "tourInfo": {
     "start": "8 am",
     "durationText": "Starts at 8 am. The timing is flexible: stay longer at any stop if you like.",

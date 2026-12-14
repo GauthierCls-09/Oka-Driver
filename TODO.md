@@ -20,8 +20,6 @@ Run `node scripts/list-todos.mjs` after a build to see the [TODO] notes that are
 ## 3. Answers needed from Oka
 - [ ] **Maximum number of passengers.** The car has 7 seats, the original brief said 4.
 - [ ] **Entrance fees for the other stops:** Berina, Lontar Museum, Maha Gangga, Ujung, Bebandem, incense workshop, snorkel spots. (Visible [TODO] on 4 tour pages.)
-- [ ] **Confirm "no waiting time and no extra-hour charge"** is what Oka means.
-- [ ] **Booking changes.** Cancellation is answered (no penalties). Can guests change the date or time?
 - [ ] **Confirm the region grouping** of transfers (Tabanan under South, Batur under Central, Sidemen / Padang Bai under East).
 - [ ] **Activity prices.** All are "ask me" by design. Add numbers only if Oka wants them shown.
 - [ ] **Business name** for the footer and which second language comes first (French or German).
@@ -29,7 +27,6 @@ Run `node scripts/list-todos.mjs` after a build to see the [TODO] notes that are
 ## 4. Map (tour pages)
 - [ ] **Confirm pin positions** (visible [TODO] on the tour pages). Approximate: Amed hub, Jemeluk, Lipah, Japanese Shipwreck, Berina, Lempuyang, Lahangan Sweet, Lontar Museum, Maha Gangga, Bebandem. Fix `map.places` in `src/data/site.json` (`lat`, `lng`, `"approx": false`).
 - [ ] **Incense workshop:** location unknown, so no pin.
-- [ ] **Contact page map is a Google Maps screenshot.** Google's terms usually do not allow reuse. Replace it with an OpenStreetMap-based image (with credit) before launch, or accept the risk.
 - [ ] Map tiles on the tour pages come from OpenStreetMap. If traffic grows, switch to a paid tile provider in `src/scripts/map.ts`.
 
 ## 5. Photos
