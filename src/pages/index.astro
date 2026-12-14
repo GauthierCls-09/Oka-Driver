@@ -9,7 +9,7 @@ import BookingForm from '../components/BookingForm.astro';
 import site from '../data/site.json';
 import { generalMessage } from '../lib/wa';
 const featured = ['snorkeling-tour', 'amlapura-tour', 'mother-temple-tour'].map((s) => site.tours.find((t) => t.slug === s)!);
-const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
+const teaser = site.activityThemes.flatMap((t) => t.items).filter((a: any) => a.photo).slice(0, 8);
 ---
 <Base title="Amed Private Driver & Transfers | Oka, English-Speaking Guide" description="Private driver in Amed, East Bali. See transfer prices from Amed to the airport, Ubud and more, then book on WhatsApp. East Bali tours and day trips with Oka, a local Balinese storyteller." ogPhoto="hero" current="/" hero>
   <section class="hero" aria-labelledby="hero-h">
@@ -74,32 +74,39 @@ const teaser = site.activityThemes.flatMap((t) => t.items).slice(0, 6);
     </div>
   </section>
 
-  <section class="alt" aria-labelledby="tours-h">
+  <section class="alt sec-tours" aria-labelledby="tours-h">
     <div class="wrap">
-      <div class="head"><p class="eyebrow">East Bali tours from Amed</p><h2 id="tours-h">Tours with stories on the way</h2>
-        <p class="lead">Temples, water palaces, rice terraces and reefs, with a local who loves to explain.</p></div>
+      <div class="head"><p class="eyebrow">Day tours from Amed</p><h2 id="tours-h">Tours with stories on the way</h2>
+        <p class="lead">Ready-made routes in East Bali, with a local who loves to explain.</p>
+        <ul class="facts" aria-label="Tour facts"><li>5 set routes</li><li>Start at 8 am, flexible</li><li>Price per car</li></ul></div>
       <div class="grid c3">{featured.map((t) => <TourCard tour={t} />)}</div>
       <p style="margin-top:2rem"><a class="btn btn-line" href="/east-bali-tours/">See all 5 tours</a></p>
     </div>
   </section>
 
-  <section class="alt" aria-labelledby="act-h">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">Activities across Bali</p>
-        <h2 id="act-h">Want to go further? I drive you there.</h2>
-        <p class="lead">Volcano sunrises, temples, waterfalls, rafting and more. Price: ask me.</p>
-        <a class="btn btn-line" href="/activities/">See all activities</a>
+  <section class="sec-acts" aria-labelledby="act-h">
+    <div class="wrap">
+      <div class="acts-head">
+        <div>
+          <p class="eyebrow">Beyond East Bali</p>
+          <h2 id="act-h">Want to go further? I drive you there.</h2>
+          <p class="lead">Build your own day anywhere in Bali. Pick one activity or several, and ask me the price.</p>
+        </div>
+        <a class="btn btn-line" href="/activities/">Choose your activities</a>
       </div>
-      <ul class="ticks">{teaser.map((a) => <li>{a.name}</li>)}</ul>
     </div>
+    <ul class="act-strip" aria-label="Activity ideas">
+      {teaser.map((a: any) => (
+        <li><a href="/activities/"><Photo name={a.photo} sizes="(min-width: 48rem) 22rem, 70vw" widths={[320, 480, 640]} /><span>{a.name}</span></a></li>
+      ))}
+    </ul>
   </section>
 
   <Reviews />
 
   <section id="contact" class="book-band">
     <div class="wrap">
-      <div class="wrap-narrow"><BookingForm dark /></div>
+      <div class="wrap-narrow"><div class="bubble"><BookingForm dark /></div></div>
     </div>
   </section>
 </Base>

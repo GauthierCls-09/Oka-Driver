@@ -344,3 +344,24 @@ body{padding-bottom:0!important}
 
 .map-img{display:block;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);margin-bottom:1rem}
 .map-img img{display:block;width:100%;height:auto}
+
+/* Home: tours vs activities, modern booking bubble */
+.facts{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.facts li{background:#fff;border:1px solid rgba(59,42,32,.15);border-radius:999px;padding:.35rem .9rem;font-weight:700;font-size:.9rem;color:var(--ocean-deep)}
+.sec-acts{background:#fff;padding-block:3rem 3.5rem;overflow:hidden}
+.acts-head{display:flex;flex-wrap:wrap;gap:1.2rem 2rem;align-items:flex-end;justify-content:space-between;margin-bottom:1.6rem}
+.acts-head>div{max-width:40rem}
+.act-strip{list-style:none;margin:0;padding:0 max(1.25rem,calc((100vw - 72rem)/2));display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:1.25rem;padding-bottom:1rem}
+.act-strip li{flex:0 0 min(70vw,17rem);scroll-snap-align:start}
+.act-strip a{position:relative;display:block;border-radius:1.6rem;overflow:hidden;aspect-ratio:3/4;color:#fff;text-decoration:none;box-shadow:var(--shadow)}
+.act-strip img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.act-strip a:hover img{transform:scale(1.05)}
+.act-strip a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(30,20,14,.82))}
+.act-strip span{position:absolute;left:1rem;right:1rem;bottom:1rem;z-index:1;font:800 1.1rem/1.2 var(--display)}
+.book-band{position:relative;overflow:hidden;padding-block:4rem;background:radial-gradient(48rem 26rem at 90% 0%,rgba(242,158,56,.42),transparent 65%),radial-gradient(44rem 26rem at 0% 100%,rgba(248,212,154,.9),transparent 65%),radial-gradient(30rem 20rem at 50% 50%,rgba(255,255,255,.7),transparent 70%),#fdf3e3}
+.book-band::before,.book-band::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.book-band::before{width:16rem;height:16rem;left:-5rem;top:2rem;background:rgba(242,158,56,.25);filter:blur(2px)}
+.book-band::after{width:11rem;height:11rem;right:6%;bottom:2rem;border:2px solid rgba(59,42,32,.18)}
+.book-band .wrap{position:relative;z-index:1}
+.bubble{position:relative;background:linear-gradient(160deg,#4a362a,#3b2a20 60%);border-radius:2.2rem;padding:clamp(1.4rem,4vw,2.6rem);box-shadow:0 30px 60px -20px rgba(59,42,32,.55),0 0 0 1px rgba(255,255,255,.06) inset}
+.bubble::after{content:"";position:absolute;left:3rem;bottom:-1.4rem;width:2.6rem;height:2.6rem;background:#3b2a20;border-radius:0 0 1.6rem 0;transform:skewX(-20deg) rotate(0deg);clip-path:polygon(0 0,100% 0,100% 100%)}
