@@ -6,7 +6,8 @@ import { generalMessage } from '../lib/wa';
 ---
 <Base title="About Oka | Balinese Driver and Storyteller from Amed" description="Meet Oka Prayoga, a Balinese private driver and guide from Amed, driving guests all over Bali since 2019. He loves explaining Balinese history and culture." ogPhoto="oka-coffee" current="/about/">
   <section>
-    <div class="wrap two">
+    <div class="wrap about-grid">
+      <div class="photo about-photo"><Photo name="oka-portrait" eager ratio="" sizes="(min-width:48rem) 40vw, 90vw" /></div>
       <div>
         <p class="eyebrow">About Oka</p>
         <h1>Hi, I'm Oka</h1>
@@ -22,7 +23,6 @@ import { generalMessage } from '../lib/wa';
         <p>Visitors come to Bali because of our culture. So I really want to share what I know with all my guests. Balinese culture is not only about ceremonies. It is also about our traditions and many other things. I want everybody to know what Balinese culture is.</p>
         <WaButton text={generalMessage()} label="Say hi on WhatsApp" />
       </div>
-      <div class="photo"><Photo name="oka-portrait" eager ratio="" /></div>
     </div>
   </section>
   <section class="alt">
@@ -32,7 +32,6 @@ import { generalMessage } from '../lib/wa';
         <div class="photo"><Photo name="temple-sarong" sizes="50vw" /></div>
         <div class="photo"><Photo name="guests-garden" sizes="50vw" /></div>
       </div>
-      <p class="small" style="margin-top:.8rem"><span class="todo">[TODO: confirm guests agreed to have their photos on the website]</span></p>
     </div>
   </section>
 </Base>

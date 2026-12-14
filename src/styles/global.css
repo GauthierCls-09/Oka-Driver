@@ -335,3 +335,9 @@ body{padding-bottom:0!important}
 .quick-menu span{font-size:.88rem;color:var(--muted,#5b4a3f)}
 @media (min-width:48rem){.quick-menu ul{grid-template-columns:repeat(5,1fr)}.quick-menu li:first-child{grid-column:auto}}
 .coverage{padding-block:2.5rem 1rem}
+
+/* About page: portrait beside the text */
+.about-grid{display:grid;gap:1.5rem}
+.about-photo{max-width:22rem;margin-inline:auto}
+.about-photo img{max-height:none!important;aspect-ratio:3/4;object-fit:cover;object-position:center 25%}
+@media (min-width:48rem){.about-grid{grid-template-columns:minmax(16rem,.8fr) 1.4fr;gap:3rem;align-items:start}.about-photo{position:sticky;top:6.5rem;max-width:none;margin:0}}
