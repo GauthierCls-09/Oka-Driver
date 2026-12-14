@@ -708,13 +708,13 @@
         },
         {
           "name": "Full day Uluwatu Temple with Kecak dance",
-          "price": null
+          "price": null,
+          "photo": "kecak"
         },
         {
           "name": "Sunset at Tanah Lot Temple with Kecak dance",
           "price": null,
-          "photo": "tanah-lot",
-          "photo2": "kecak"
+          "photo": "tanah-lot"
         }
       ]
     },
