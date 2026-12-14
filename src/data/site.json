@@ -184,6 +184,10 @@
     "kecak": {
       "file": "kecak-dance.jpg",
       "alt": "Kecak dance performers in black and white checked cloth around two dancers at sunset by the sea"
+    },
+    "tegallalang": {
+      "file": "tegallalang-rice-terrace-swing.jpg",
+      "alt": "A woman in a flowing blue dress on a swing above the green Tegallalang rice terraces"
     }
   },
   "trust": [
@@ -721,7 +725,8 @@
         },
         {
           "name": "Swing at Tegallalang rice terrace",
-          "price": null
+          "price": null,
+          "photo": "tegallalang"
         },
         {
           "name": "Sekumpul Waterfall",
