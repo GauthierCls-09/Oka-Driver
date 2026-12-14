@@ -359,9 +359,6 @@ body{padding-bottom:0!important}
 .act-strip a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(30,20,14,.82))}
 .act-strip span{position:absolute;left:1rem;right:1rem;bottom:1rem;z-index:1;font:800 1.1rem/1.2 var(--display)}
 .book-band{position:relative;overflow:hidden;padding-block:4rem;background:radial-gradient(48rem 26rem at 90% 0%,rgba(242,158,56,.42),transparent 65%),radial-gradient(44rem 26rem at 0% 100%,rgba(248,212,154,.9),transparent 65%),radial-gradient(30rem 20rem at 50% 50%,rgba(255,255,255,.7),transparent 70%),#fdf3e3}
-.book-band::before,.book-band::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
-.book-band::before{width:16rem;height:16rem;left:-5rem;top:2rem;background:rgba(242,158,56,.25);filter:blur(2px)}
-.book-band::after{width:11rem;height:11rem;right:6%;bottom:2rem;border:2px solid rgba(59,42,32,.18)}
 .book-band .wrap{position:relative;z-index:1}
 .bubble{position:relative;background:linear-gradient(160deg,#4a362a,#3b2a20 60%);border-radius:2.2rem;padding:clamp(1.4rem,4vw,2.6rem);box-shadow:0 30px 60px -20px rgba(59,42,32,.55),0 0 0 1px rgba(255,255,255,.06) inset}
 
