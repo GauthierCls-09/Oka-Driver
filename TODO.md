@@ -27,8 +27,8 @@ Still missing: amed-coast, lahangan-sweet (the dusk view is used provisionally),
 - [ ] **Check the dusk photo** shown for "Sunrise or sunset at Lahangan Sweet": is it really Lahangan Sweet?
 - [x] Taman Beji confirmed.
 - [x] Photo rights confirmed OK: several photos look like they come from the internet (waterfalls, Tirta Empul, Batur sunrise, Tirta Gangga). Confirm Oka owns them or has permission.
-- [x] Children's faces blurred (Lempuyang, Tirta Empul) and the car licence plate blurred. Still open: consent of the adult guests on the Mount Agung and Lempuyang photos.
-- [ ] **Guest consent** for the 5 photos that show guests (the photo with the child was removed; the new Tirta Gangga photo has the child covered).
+- [x] Children's faces blurred (Lempuyang, Tirta Empul) and the car licence plate blurred. Guest consent: confirmed (see below).
+- [x] **Guest consent**: guests agreed to have their photos on the website (confirmed by the owner). Children's faces stay blurred or covered.
 - [ ] Optional static map image of Amed.
 
 ## Technical
@@ -36,4 +36,4 @@ Still missing: amed-coast, lahangan-sweet (the dusk view is used provisionally),
 - [ ] Which language comes first (French or German)?
 - [ ] Re-run Lighthouse after real photos are added.
 
-**Photos received but not placed (location unconfirmed, waiting for the owner):** a mirror-water gate with stairs and a man in a sarong, a rice-terrace view under a thatch roof, a rice-field hut, a diver at a coral-covered wreck, and a snorkeler with a sea turtle. Adult guests in the Besakih stairs and Ujung photos need consent.
+**Photos received but not placed (location unconfirmed, waiting for the owner):** a mirror-water gate with stairs and a man in a sarong, a rice-terrace view under a thatch roof, a rice-field hut, a diver at a coral-covered wreck, and a snorkeler with a sea turtle.
