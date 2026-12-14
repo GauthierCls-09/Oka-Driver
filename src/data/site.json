@@ -46,8 +46,8 @@
       "alt": "Oka standing in front of his silver Toyota Avanza"
     },
     "snorkel-jemeluk": {
-      "file": null,
-      "needed": "Jemeluk Underwater Temple: snorkelers or the statues underwater"
+      "file": "jemeluk-underwater-temple.jpg",
+      "alt": "A small Balinese shrine covered in coral underwater at the Jemeluk underwater temple"
     },
     "snorkel-lipah": {
       "file": null,
@@ -86,8 +86,8 @@
       "alt": "A man rolling incense sticks by hand in a workshop"
     },
     "ujung": {
-      "file": null,
-      "needed": "Ujung Water Palace (Taman Ujung), wide view"
+      "file": "ujung-water-palace.jpg",
+      "alt": "View down the long stairway over the gardens and ponds of Ujung Water Palace, with the sea on the horizon"
     },
     "virgin-beach": {
       "file": "virgin-beach.jpg",
@@ -98,8 +98,8 @@
       "needed": "Bebandem rice terraces"
     },
     "besakih": {
-      "file": null,
-      "needed": "Besakih Mother Temple with its tiered shrines"
+      "file": "besakih-mother-temple.jpg",
+      "alt": "Besakih temple at dusk with Mount Agung rising behind the clouds"
     },
     "activities": {
       "file": null,
@@ -160,6 +160,14 @@
     "tirta-gangga-stones": {
       "file": "tirta-gangga-stepping-stones.jpg",
       "alt": "A visitor sitting on a stepping stone among koi carp in a pond at Tirta Gangga water garden"
+    },
+    "ujung-view": {
+      "file": "ujung-water-palace-view.jpg",
+      "alt": "A visitor looking over the pavilion and green pond of Ujung Water Palace"
+    },
+    "besakih-stairs": {
+      "file": "besakih-temple-stairs.jpg",
+      "alt": "Two guests in sarongs embracing at the foot of the dragon-guarded stairway at Besakih temple"
     }
   },
   "trust": [
@@ -427,7 +435,8 @@
         "incense",
         "tirta-gangga",
         "tirta-gangga-stones",
-        "lempuyang"
+        "lempuyang",
+        "ujung-view"
       ],
       "stops": [
         {
@@ -506,7 +515,8 @@
         "lempuyang",
         "tirta-gangga",
         "tirta-gangga-stones",
-        "ujung"
+        "ujung",
+        "ujung-view"
       ],
       "stops": [
         {
@@ -581,6 +591,7 @@
         "tirta-gangga-stones",
         "bebandem",
         "besakih",
+        "besakih-stairs",
         "temple-sarong"
       ],
       "stops": [

@@ -23,7 +23,7 @@ Run `node scripts/list-todos.mjs` after a build to see them page by page.
 
 ## Photos needed (grey placeholders on the site)
 Added from Oka: portrait, car, Tirta Empul (2), Taman Beji, rafting, ATV, 5 waterfalls (Sekumpul, Gitgit, Tukad Cepung, Kanto Lampo, Tegenungan), Batur sunrise, Agung summit, Virgin Beach, incense workshop, Lempuyang gates, Tirta Gangga (2), and one dusk view.
-Still missing: amed-coast, snorkel-jemeluk, snorkel-lipah, shipwreck, berina-terraces, lahangan-sweet (the dusk view is used provisionally), lontar-museum, maha-gangga, ujung, bebandem, besakih, and photos for Ulun Danu Beratan, Uluwatu, Tanah Lot, Tenganan, Tegallalang swing, dolphins at Lovina.
+Still missing: amed-coast, snorkel-lipah, shipwreck, berina-terraces, lahangan-sweet (the dusk view is used provisionally), lontar-museum, maha-gangga, bebandem, and photos for Ulun Danu Beratan, Uluwatu, Tanah Lot, Tenganan, Tegallalang swing, dolphins at Lovina.
 - [ ] **Check the dusk photo** shown for "Sunrise or sunset at Lahangan Sweet": is it really Lahangan Sweet?
 - [x] Taman Beji confirmed.
 - [x] Photo rights confirmed OK: several photos look like they come from the internet (waterfalls, Tirta Empul, Batur sunrise, Tirta Gangga). Confirm Oka owns them or has permission.
@@ -35,3 +35,5 @@ Still missing: amed-coast, snorkel-jemeluk, snorkel-lipah, shipwreck, berina-ter
 - [ ] Set the real domain: `SITE_URL` when building (sitemap, robots, canonical, Open Graph all use `https://example.com` until then).
 - [ ] Which language comes first (French or German)?
 - [ ] Re-run Lighthouse after real photos are added.
+
+**Photos received but not placed (location unconfirmed, waiting for the owner):** a mirror-water gate with stairs and a man in a sarong, a rice-terrace view under a thatch roof, a rice-field hut, a diver at a coral-covered wreck, and a snorkeler with a sea turtle. Adult guests in the Besakih stairs and Ujung photos need consent.
