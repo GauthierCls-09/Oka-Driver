@@ -1,29 +1,42 @@
 ---
 import site from '../data/site.json';
 const p = site.practical;
+// Icons: simple 24x24 stroke paths (decorative).
+const ic = {
+  car: '<path d="M5 16V11l1.6-4.2A2 2 0 0 1 8.5 5.5h7a2 2 0 0 1 1.9 1.3L19 11v5"/><path d="M3 16h18v3H3z"/><circle cx="7.5" cy="13.5" r=".6"/><circle cx="16.5" cy="13.5" r=".6"/>',
+  pay: '<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/>',
+  deposit: '<path d="M12 3v18M16 7.5c0-1.4-1.8-2.5-4-2.5s-4 1.1-4 2.5 1.8 2.5 4 2.5 4 1.1 4 2.5-1.8 2.5-4 2.5-4-1.1-4-2.5"/>',
+  cancel: '<circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/>',
+  change: '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/>',
+  fee: '<path d="M4 9a2 2 0 0 0 0 6v3h16v-3a2 2 0 0 1 0-6V6H4z"/><path d="M14 6v12" stroke-dasharray="2 2"/>',
+  child: '<circle cx="12" cy="8" r="3"/><path d="M6 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/>',
+  wa: '<path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/>',
+  pin: '<path d="M12 21s6.5-6 6.5-11A6.5 6.5 0 0 0 5.5 10C5.5 15 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/>',
+};
 const rows = [
-  ['Car', p.carModel, null, 'car model'],
-  ['Payment', p.payment, null, 'payment methods (cash IDR, bank transfer, other?)'],
-  ['Deposit', p.deposit, null, 'deposit yes/no and amount'],
-  ['Cancellation', p.cancellation, null, 'cancellation policy'],
-  ['Changes', p.changes, null, 'can guests change date or time?'],
-  ['Entrance fees', p.entranceFees, null, 'entrance fees included or not (per tour)'],
-  ['Child seat', p.childSeat, null, 'child seat available?'],
-  ['WhatsApp', 'Available 24 hours', null, ''],
-  ['Pickup outside Amed', p.pickupOutsideAmed, null, 'pickup outside Amed, extra charge?'],
+  ['car', 'Car', p.carModel],
+  ['pay', 'Payment', p.payment],
+  ['deposit', 'Deposit', p.deposit],
+  ['cancel', 'Cancellation', p.cancellation],
+  ['change', 'Changes', p.changes],
+  ['fee', 'Entrance fees', p.entranceFees],
+  ['child', 'Child seat', p.childSeat],
+  ['wa', 'WhatsApp', 'Available 24 hours'],
+  ['pin', 'Pickup outside Amed', p.pickupOutsideAmed],
 ] as const;
 ---
-<dl class="practical">
-  {rows.map(([k, v, extra, todo]) => (
-    <>
-      <dt>{k}</dt>
-      <dd>{v ?? <span class="todo">[TODO: {todo}]</span>}</dd>
-    </>
+<ul class="practical">
+  {rows.map(([k, label, v]) => (
+    <li>
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" set:html={ic[k]} /></span>
+      <div><h3>{label}</h3><p>{v}</p></div>
+    </li>
   ))}
-</dl>
+</ul>
 <style>
-  .practical{display:grid;gap:.2rem 1.2rem;margin:0}
-  @media (min-width:40rem){.practical{grid-template-columns:11rem 1fr}}
-  dt{font-weight:700;color:var(--ocean);margin-top:.6rem}
-  dd{margin:0}
+  .practical{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))}
+  .practical li{display:flex;gap:.85rem;align-items:flex-start;background:#fff;border:1px solid rgba(59,42,32,.1);border-radius:var(--r);padding:1rem 1.1rem;box-shadow:0 1px 2px rgba(59,42,32,.05)}
+  .ic{flex:none;display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--glow);color:var(--ocean-deep)}
+  h3{margin:0 0 .2rem;font:800 1.1rem var(--display);color:var(--ocean-deep)}
+  p{margin:0;line-height:1.5;color:var(--ink)}
 </style>
