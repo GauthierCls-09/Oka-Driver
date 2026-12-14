@@ -302,7 +302,7 @@
     "carModel": "Toyota Avanza (2016), 7 seats, air conditioning, big space for luggage.",
     "payment": "Cash in IDR, cash in euro, or bank transfer.",
     "deposit": "Sometimes yes, sometimes no. If yes, the deposit is IDR 100,000.",
-    "cancellation": null,
+    "cancellation": "There are no penalties for cancellations.",
     "entranceFees": "Not included in the tour. You pay at the gate, per person. See the list on each tour page. If you want me to include them, ask me.",
     "childSeat": "Sorry, I don't have a child seat.",
     "pickupOutsideAmed": "Yes, it is possible, with no extra charge."
@@ -818,7 +818,7 @@
     },
     {
       "q": "What if I need to cancel?",
-      "a": "[TODO: cancellation policy]"
+      "a": "There are no penalties for cancellations."
     },
     {
       "q": "Are entrance fees included in the tours?",
