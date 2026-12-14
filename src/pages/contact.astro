@@ -8,12 +8,12 @@ import site from '../data/site.json';
 import { generalMessage } from '../lib/wa';
 const ld = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: site.faq.filter((f) => !f.a.includes('[TODO')).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 ---
-<Base title="FAQ & Contact | Oka, Private Driver in Amed (WhatsApp)" description="Questions about transfers and tours from Amed? Read the FAQ or message Oka on WhatsApp. Area served: all of Bali, based in Amed, East Bali." ogPhoto="hero" jsonLd={ld} current="/contact/">
+<Base title="FAQ & Contact | Oka, Private Driver in Amed (WhatsApp)" description="Questions about transfers and tours from Amed? Read the FAQ or message Oka on WhatsApp. Area served: all around Bali except the west coast, based in Amed, East Bali." ogPhoto="hero" jsonLd={ld} current="/contact/">
   <section>
     <div class="wrap">
       <p class="eyebrow">Contact</p>
       <h1>Message me on WhatsApp</h1>
-      <p class="lead">The fastest way to reach me: <strong>{site.business.whatsappDisplay}</strong>. I serve all of Bali, and I am based in Amed.</p>
+      <p class="lead">The fastest way to reach me: <strong>{site.business.whatsappDisplay}</strong>. I drive all around Bali, except the west coast, and I am based in Amed.</p>
       <p><WaButton text={generalMessage()} label="Open WhatsApp" /></p>
       <ul class="contact-list">
         <li><strong>Email</strong> <a href={`mailto:${site.business.email}`}>{site.business.email}</a></li>

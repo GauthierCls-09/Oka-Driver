@@ -188,6 +188,10 @@
     "tegallalang": {
       "file": "tegallalang-rice-terrace-swing.jpg",
       "alt": "A woman in a flowing blue dress on a swing above the green Tegallalang rice terraces"
+    },
+    "bali-map": {
+      "file": "map-bali-oka-home.png",
+      "alt": "Map of Bali with a pin on the east coast marking Oka's home in Lean village, near Amed"
     }
   },
   "trust": [

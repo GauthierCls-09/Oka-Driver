@@ -29,7 +29,7 @@ Still missing: amed-coast, lahangan-sweet (the dusk view is used provisionally),
 - [x] Photo rights confirmed OK: several photos look like they come from the internet (waterfalls, Tirta Empul, Batur sunrise, Tirta Gangga). Confirm Oka owns them or has permission.
 - [x] Children's faces blurred (Lempuyang, Tirta Empul) and the car licence plate blurred. Guest consent: confirmed (see below).
 - [x] **Guest consent**: guests agreed to have their photos on the website (confirmed by the owner). Children's faces stay blurred or covered.
-- [ ] Optional static map image of Amed.
+- [x] Static map image: done (Bali map with Oka Home pin, links to Google Maps).
 
 ## Technical
 - [ ] Set the real domain: `SITE_URL` when building (sitemap, robots, canonical, Open Graph all use `https://example.com` until then).
