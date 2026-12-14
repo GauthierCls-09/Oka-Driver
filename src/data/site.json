@@ -12,6 +12,7 @@
     "instagram": "okaprayoga__",
     "googleMapsUrl": "https://www.google.com/maps/place/Oka+Home+Lean/@-8.3565944,115.6866746,16.84z/data=!4m6!3m5!1s0x2dcdff006661397f:0x77cd0da49cf76323!8m2!3d-8.3579845!4d115.684397!16s%2Fg%2F11vy73gnyw?entry=ttu",
     "siteUrlTodo": "Set the real domain in astro.config.mjs (SITE_URL).",
+    "googleReviewsUrl": "https://www.google.com/maps/place/Oka+Home+Lean/@-8.3344839,114.9058577,9.75z/data=!4m6!3m5!1s0x2dcdff006661397f:0x77cd0da49cf76323!8m2!3d-8.3579845!4d115.684397!16s%2Fg%2F11vy73gnyw?entry=ttu",
     "instagramUrl": "https://www.instagram.com/okaprayoga__/",
     "facebook": "Oka Prayoga",
     "facebookUrl": null
@@ -786,7 +787,7 @@
     }
   ],
   "reviews": [],
-  "reviewsTodo": "Paste Oka's real reviews here, each with author, date, text and the Google or TripAdvisor link.",
+  "reviewsTodo": "Paste the latest Google reviews here, each with author, date, text and link (the Google page could not be read automatically).",
   "faq": [
     {
       "q": "How much is a transfer from Amed?",
