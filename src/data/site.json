@@ -109,10 +109,6 @@
       "file": "tirta-gangga-cafe-selfie.jpg",
       "alt": "Oka and a family of guests smiling together at the Isen café in the Tirta Gangga water garden"
     },
-    "tirta-empul": {
-      "file": "tirta-empul-spouts.jpg",
-      "alt": "Visitors under the water spouts in the purification pool of Tirta Empul temple"
-    },
     "tirta-empul-2": {
       "file": "tirta-empul-pool.jpg",
       "alt": "The long purification pool of Tirta Empul temple, with visitors standing under the spouts"
@@ -656,7 +652,7 @@
           "photo": "lahangan-sweet"
         },
         {
-          "name": "Sunrise trekking on Mount Batur",
+          "name": "Sunrise trekking / jeep tour at Mount Batur",
           "price": null,
           "photo": "batur-sunrise"
         },
@@ -664,11 +660,6 @@
           "name": "Sunrise trekking on Mount Agung",
           "price": null,
           "photo": "agung-summit"
-        },
-        {
-          "name": "Sunrise jeep tour at Mount Batur",
-          "price": null,
-          "photo": "batur-sunrise"
         }
       ]
     },
@@ -679,8 +670,7 @@
         {
           "name": "Purification at Tirta Empul",
           "price": null,
-          "photo": "tirta-empul",
-          "photo2": "tirta-empul-2"
+          "photo": "tirta-empul-2"
         },
         {
           "name": "Purification at Taman Beji waterfall",
