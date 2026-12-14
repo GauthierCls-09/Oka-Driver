@@ -288,7 +288,13 @@ body{padding-bottom:0!important}
 .duo{display:grid;grid-template-columns:1fr 1fr}
 .duo img{aspect-ratio:3/4!important}
 .car-photo img{aspect-ratio:4/5;object-fit:cover;object-position:center 55%}
-.card.tour-card img{aspect-ratio:auto}
+.card.tour-card .card-img{aspect-ratio:4/3;background:var(--sand)}
+.card.tour-card .card-img picture{display:block;width:100%;height:100%}
+.card.tour-card .card-img img,.card.tour-card .card-img .ph{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;object-position:center}
+.card.tour-card .body{gap:.55rem}
+.card.tour-card h3{font-size:1.3rem}
+.card.tour-card .card-foot{margin-top:auto;padding-top:.9rem;border-top:1px solid rgba(59,42,32,.1)}
+.card.tour-card .card-foot::after{content:"View tour \2192";font-weight:700;color:var(--link);white-space:nowrap}
 .two .photo img{max-height:30rem;object-fit:cover;object-position:center 40%}
 
 /* Quick menu and coverage (home) */
