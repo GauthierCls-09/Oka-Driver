@@ -34,16 +34,16 @@
       "alt": "Oka and two guests sitting in a temple pavilion, with other visitors wearing sarongs"
     },
     "oka-portrait": {
-      "file": null,
-      "needed": "Clean portrait of Oka alone, smiling, good light, vertical or square, at least 1200 px"
+      "file": "oka-portrait.jpg",
+      "alt": "Oka smiling, wearing a white shirt and a white Balinese udeng headcloth with a red hibiscus flower"
     },
     "amed-coast": {
       "file": null,
       "needed": "Amed coast: fishing boats on black sand with Mount Agung behind"
     },
     "car": {
-      "file": null,
-      "needed": "Oka's car: exterior and inside (seats, luggage space)"
+      "file": "oka-car-toyota-avanza.jpg",
+      "alt": "Oka standing in front of his silver Toyota Avanza"
     },
     "snorkel-jemeluk": {
       "file": null,
@@ -62,12 +62,12 @@
       "needed": "Berina Rice Terrace, green and wide"
     },
     "lempuyang": {
-      "file": null,
-      "needed": "Lempuyang Temple: the Gates of Heaven with Mount Agung"
+      "file": "lempuyang-gates.jpg",
+      "alt": "Visitors standing between the split gates of Lempuyang Temple, reflected in a mirror of water, with Mount Agung behind"
     },
     "lahangan-sweet": {
-      "file": null,
-      "needed": "Lahangan Sweet at sunrise or sunset"
+      "file": "dusk-view-east-bali.jpg",
+      "alt": "Dusk glow over dark mountains and the sea, with a distant volcano on the horizon"
     },
     "lontar-museum": {
       "file": null,
@@ -78,20 +78,20 @@
       "needed": "Maha Gangga Valley"
     },
     "tirta-gangga": {
-      "file": null,
-      "needed": "Tirta Gangga water palace: pools and stepping stones"
+      "file": "tirta-gangga-fountain.jpg",
+      "alt": "Stone guardian statues and the tiered fountain in the Tirta Gangga water garden"
     },
     "incense": {
-      "file": null,
-      "needed": "Incense-making workshop: hands rolling incense"
+      "file": "incense-making.jpg",
+      "alt": "A man rolling incense sticks by hand in a workshop"
     },
     "ujung": {
       "file": null,
       "needed": "Ujung Water Palace (Taman Ujung), wide view"
     },
     "virgin-beach": {
-      "file": null,
-      "needed": "Virgin Beach: white sand and blue water"
+      "file": "virgin-beach.jpg",
+      "alt": "Virgin Beach with white sand, turquoise water and rows of colourful umbrellas and sun loungers"
     },
     "bebandem": {
       "file": null,
@@ -108,6 +108,58 @@
     "tirta-gangga-selfie": {
       "file": "tirta-gangga-cafe-selfie.jpg",
       "alt": "Oka and a family of guests smiling together at the Isen café in the Tirta Gangga water garden"
+    },
+    "tirta-empul": {
+      "file": "tirta-empul-spouts.jpg",
+      "alt": "Visitors under the water spouts in the purification pool of Tirta Empul temple"
+    },
+    "tirta-empul-2": {
+      "file": "tirta-empul-pool.jpg",
+      "alt": "The long purification pool of Tirta Empul temple, with visitors standing under the spouts"
+    },
+    "taman-beji": {
+      "file": "taman-beji-waterfall.jpg",
+      "alt": "Taman Beji waterfall between carved stone faces, with a pool below"
+    },
+    "rafting": {
+      "file": "white-water-rafting.jpg",
+      "alt": "Three people in a red raft with paddles on white water"
+    },
+    "atv": {
+      "file": "atv-ride.jpg",
+      "alt": "A rider on a red quad bike splashing through a muddy jungle track"
+    },
+    "tegenungan": {
+      "file": "tegenungan-waterfall.jpg",
+      "alt": "Tegenungan waterfall with visitors swimming in the pool below"
+    },
+    "gitgit": {
+      "file": "gitgit-waterfall.jpg",
+      "alt": "Gitgit waterfall falling through green forest"
+    },
+    "tukad-cepung": {
+      "file": "tukad-cepung-waterfall.jpg",
+      "alt": "Tukad Cepung waterfall inside a cave, with light coming through the opening above"
+    },
+    "kanto-lampo": {
+      "file": "kanto-lampo-waterfall.jpg",
+      "alt": "Kanto Lampo waterfall flowing over a wide stair of dark rocks"
+    },
+    "sekumpul": {
+      "file": "sekumpul-waterfall.jpg",
+      "alt": "Sekumpul waterfalls in the green forest under a blue sky"
+    },
+    "batur-sunrise": {
+      "file": "batur-sunrise.jpg",
+      "alt": "Trekkers watching the sunrise above a sea of clouds from Mount Batur, with Mount Agung in the distance"
+    },
+    "agung-summit": {
+      "file": "agung-summit.jpg",
+      "alt": "Trekkers holding the \"Puncak Sejati Mt. Agung 3142 mdpl\" sign at the summit of Mount Agung"
+    },
+    "tirta-gangga-stones": {
+      "file": "tirta-gangga-stepping-stones.jpg",
+      "alt": "A visitor sitting on a stepping stone among koi carp in a pond at Tirta Gangga water garden"
     }
   },
   "trust": [
@@ -294,7 +346,8 @@
         "lempuyang",
         "lontar-museum",
         "maha-gangga",
-        "tirta-gangga"
+        "tirta-gangga",
+        "tirta-gangga-stones"
       ],
       "stops": [
         {
@@ -373,6 +426,7 @@
         "berina-terraces",
         "incense",
         "tirta-gangga",
+        "tirta-gangga-stones",
         "lempuyang"
       ],
       "stops": [
@@ -451,6 +505,7 @@
       "gallery": [
         "lempuyang",
         "tirta-gangga",
+        "tirta-gangga-stones",
         "ujung"
       ],
       "stops": [
@@ -523,6 +578,7 @@
       "photo": "tirta-gangga-selfie",
       "gallery": [
         "tirta-gangga",
+        "tirta-gangga-stones",
         "bebandem",
         "besakih",
         "temple-sarong"
@@ -585,19 +641,23 @@
       "items": [
         {
           "name": "Sunrise or sunset at Lahangan Sweet",
-          "price": null
+          "price": null,
+          "photo": "lahangan-sweet"
         },
         {
           "name": "Sunrise trekking on Mount Batur",
-          "price": null
+          "price": null,
+          "photo": "batur-sunrise"
         },
         {
           "name": "Sunrise trekking on Mount Agung",
-          "price": null
+          "price": null,
+          "photo": "agung-summit"
         },
         {
           "name": "Sunrise jeep tour at Mount Batur",
-          "price": null
+          "price": null,
+          "photo": "batur-sunrise"
         }
       ]
     },
@@ -607,11 +667,14 @@
       "items": [
         {
           "name": "Purification at Tirta Empul",
-          "price": null
+          "price": null,
+          "photo": "tirta-empul",
+          "photo2": "tirta-empul-2"
         },
         {
           "name": "Purification at Taman Beji waterfall",
-          "price": null
+          "price": null,
+          "photo": "taman-beji"
         },
         {
           "name": "Ulun Danu Beratan Temple",
@@ -641,23 +704,28 @@
         },
         {
           "name": "Sekumpul Waterfall",
-          "price": null
+          "price": null,
+          "photo": "sekumpul"
         },
         {
           "name": "Gitgit Waterfall",
-          "price": null
+          "price": null,
+          "photo": "gitgit"
         },
         {
           "name": "Tukad Cepung Waterfall",
-          "price": null
+          "price": null,
+          "photo": "tukad-cepung"
         },
         {
           "name": "Kanto Lampo Waterfall",
-          "price": null
+          "price": null,
+          "photo": "kanto-lampo"
         },
         {
           "name": "Tegenungan Waterfall",
-          "price": null
+          "price": null,
+          "photo": "tegenungan"
         },
         {
           "name": "Swim with dolphins at Lovina",
@@ -671,11 +739,13 @@
       "items": [
         {
           "name": "ATV ride",
-          "price": null
+          "price": null,
+          "photo": "atv"
         },
         {
           "name": "Rafting",
-          "price": null
+          "price": null,
+          "photo": "rafting"
         }
       ]
     }

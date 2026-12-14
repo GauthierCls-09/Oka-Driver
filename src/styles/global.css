@@ -315,3 +315,12 @@ blockquote{margin:0;padding:1.2rem 1.4rem;background:#fff;border-radius:var(--r)
 body{padding-bottom:0!important}
 .site-footer{padding-bottom:6rem}
 @media (min-width:62rem){.site-footer{padding-bottom:3rem}}
+
+/* photo sizing: same shape for card and gallery tiles */
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery .photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.duo{display:grid;grid-template-columns:1fr 1fr}
+.duo img{aspect-ratio:3/4!important}
+.car-photo img{aspect-ratio:4/5;object-fit:cover;object-position:center 55%}
+.card.tour-card img{aspect-ratio:auto}
+.two .photo img{max-height:30rem;object-fit:cover;object-position:center 40%}

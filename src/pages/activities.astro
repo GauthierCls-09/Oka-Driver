@@ -22,7 +22,7 @@ import { generalMessage } from '../lib/wa';
         <div class="grid c3">
           {theme.items.map((a: any) => (
             <article class="card">
-              <Photo name="activities" widths={[320, 480, 640]} />
+              {a.photo2 ? <div class="duo"><Photo name={a.photo} widths={[320, 480, 640]} sizes="25vw" /><Photo name={a.photo2} widths={[320, 480, 640]} sizes="25vw" /></div> : <Photo name={a.photo ?? 'activities'} widths={[320, 480, 640]} />}
               <div class="body">
                 <h3>{a.name}</h3>
                 {a.todo && <p><span class="todo">[TODO: {a.todo}]</span></p>}

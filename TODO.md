@@ -22,8 +22,12 @@ Run `node scripts/list-todos.mjs` after a build to see them page by page.
 - [ ] Map tiles come from OpenStreetMap (free, with attribution). The visitor's IP is seen by OpenStreetMap, but no cookies are set. If traffic grows, switch to a paid tile provider in `src/scripts/map.ts`.
 
 ## Photos needed (grey placeholders on the site)
-oka-portrait (hero and About), amed-coast, car, snorkel-jemeluk, snorkel-lipah, shipwreck, berina-terraces, lempuyang, lahangan-sweet, lontar-museum, maha-gangga, tirta-gangga, incense, ujung, virgin-beach, bebandem, besakih, and one photo per activity (currently one shared placeholder).
-The hero uses a wide photo of Oka with two guests until a better portrait exists.
+Added from Oka: portrait, car, Tirta Empul (2), Taman Beji, rafting, ATV, 5 waterfalls (Sekumpul, Gitgit, Tukad Cepung, Kanto Lampo, Tegenungan), Batur sunrise, Agung summit, Virgin Beach, incense workshop, Lempuyang gates, Tirta Gangga (2), and one dusk view.
+Still missing: amed-coast, snorkel-jemeluk, snorkel-lipah, shipwreck, berina-terraces, lahangan-sweet (the dusk view is used provisionally), lontar-museum, maha-gangga, ujung, bebandem, besakih, and photos for Ulun Danu Beratan, Uluwatu, Tanah Lot, Tenganan, Tegallalang swing, dolphins at Lovina.
+- [ ] **Check the dusk photo** shown for "Sunrise or sunset at Lahangan Sweet": is it really Lahangan Sweet?
+- [x] Taman Beji confirmed.
+- [x] Photo rights confirmed OK: several photos look like they come from the internet (waterfalls, Tirta Empul, Batur sunrise, Tirta Gangga). Confirm Oka owns them or has permission.
+- [x] Children's faces blurred (Lempuyang, Tirta Empul) and the car licence plate blurred. Still open: consent of the adult guests on the Mount Agung and Lempuyang photos.
 - [ ] **Guest consent** for the 5 photos that show guests (the photo with the child was removed; the new Tirta Gangga photo has the child covered).
 - [ ] Optional static map image of Amed.
 
