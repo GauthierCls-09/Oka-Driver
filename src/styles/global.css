@@ -335,7 +335,8 @@ body{padding-bottom:0!important}
 .trip-pull{position:relative;z-index:3;margin-top:-3rem}
 .hero-inner{padding-bottom:5.5rem}
 .trip{background:#fff;border-radius:1.4rem;padding:1.1rem;box-shadow:0 18px 40px -12px rgba(59,42,32,.35);border:1px solid rgba(59,42,32,.08)}
-.trip-title{font-size:1.3rem;margin:0 0 .8rem}
+.trip-title{font-size:1.3rem;margin:0}
+.trip-sub{margin:.15rem 0 .9rem;color:var(--muted)}
 .trip-bar{display:grid;gap:.6rem}
 .trip-route{display:grid;gap:.6rem;position:relative}
 .tf{background:#f6efe6;border:2px solid transparent;border-radius:1rem;padding:.5rem .9rem .35rem;transition:border-color .15s,background .15s}
@@ -368,4 +369,3 @@ body{padding-bottom:0!important}
   .trip-go{align-self:stretch;padding-inline:1.8rem}
 }
 
-.coverage-line{margin:1.4rem 0 0;text-align:center;font:800 1.25rem var(--display);color:var(--ocean-deep)}

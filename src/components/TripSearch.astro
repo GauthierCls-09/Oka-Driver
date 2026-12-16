@@ -7,7 +7,8 @@ const places = ['Amed', ...site.transfers.map((t) => t.name)];
 const rates = site.transfers.map((t) => ({ name: t.name, price: t.price }));
 ---
 <form class="trip" data-trip novalidate aria-labelledby="trip-h">
-  <h2 id="trip-h" class="trip-title">Where do you want to go?</h2>
+  <h2 id="trip-h" class="trip-title">Where would you like to go?</h2>
+  <p class="trip-sub">I will gladly drive you anywhere in Bali.</p>
   <div class="trip-bar">
     <div class="trip-route">
       <div class="tf">
