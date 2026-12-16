@@ -22,6 +22,14 @@ export function transferMessage(opts: { name?: string; price?: number | null; di
   return `Hi Oka! I'd like a transfer ${route}${priceTxt}. ${blanks(['Date', 'Time', 'People', 'Luggage', 'Pickup hotel'])}`;
 }
 
+export function tripMessage(o: { from?: string; to?: string; price?: number | null; people?: number; luggage?: number }): string {
+  const { from, to, price, people, luggage } = o;
+  const priceTxt = price ? ` (${formatIDR(price)})` : '';
+  const trip = `from ${from || ELLIPSIS} to ${to || ELLIPSIS}${priceTxt}`;
+  const bags = luggage === undefined ? ELLIPSIS : String(luggage);
+  return `Hi Oka! I'd like a transfer ${trip}. People: ${people ?? ELLIPSIS} Luggage: ${bags} ${blanks(['Date', 'Time', 'Pickup hotel'])}`;
+}
+
 export function tourMessage(name: string, choiceLabel?: string | null, choice?: string | null): string {
   const pick = choiceLabel ? ` ${choiceLabel}: ${choice || 'I have not chosen yet'}.` : '';
   return `Hi Oka! I'd like to book the ${name}.${pick} ${blanks(['Date', 'People', 'Pickup hotel'])}`;

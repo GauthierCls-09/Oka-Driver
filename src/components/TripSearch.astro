@@ -1,0 +1,48 @@
+---
+import site from '../data/site.json';
+import WaIcon from './WaIcon.astro';
+import { waLink, tripMessage } from '../lib/wa';
+// Transfer search bar: From / To / Guests / Luggage. Opens WhatsApp with the details filled in.
+const places = ['Amed', ...site.transfers.map((t) => t.name)];
+const rates = site.transfers.map((t) => ({ name: t.name, price: t.price }));
+---
+<form class="trip" data-trip novalidate aria-labelledby="trip-h">
+  <h2 id="trip-h" class="trip-title">Where do you want to go?</h2>
+  <div class="trip-bar">
+    <div class="trip-route">
+      <div class="tf">
+        <label for="trip-from">From</label>
+        <input id="trip-from" name="from" type="text" value="Amed" list="trip-places" autocomplete="off" autocapitalize="words" data-from />
+      </div>
+      <button type="button" class="trip-swap" data-swap aria-label="Swap From and To">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>
+      </button>
+      <div class="tf">
+        <label for="trip-to">To</label>
+        <input id="trip-to" name="to" type="text" placeholder="City, airport or hotel" list="trip-places" autocomplete="off" autocapitalize="words" data-to />
+      </div>
+    </div>
+    <div class="trip-nums">
+      <div class="tf step" role="group" aria-labelledby="trip-g">
+        <span class="lbl" id="trip-g">Guests</span>
+        <div class="stepper">
+          <button type="button" data-step="-1" data-for="guests" aria-label="Fewer guests">−</button>
+          <output data-out="guests" aria-live="polite">2</output>
+          <button type="button" data-step="1" data-for="guests" aria-label="More guests">+</button>
+        </div>
+      </div>
+      <div class="tf step" role="group" aria-labelledby="trip-l">
+        <span class="lbl" id="trip-l">Luggage</span>
+        <div class="stepper">
+          <button type="button" data-step="-1" data-for="luggage" aria-label="Fewer bags">−</button>
+          <output data-out="luggage" aria-live="polite">1</output>
+          <button type="button" data-step="1" data-for="luggage" aria-label="More bags">+</button>
+        </div>
+      </div>
+    </div>
+    <a class="btn btn-wa trip-go" href={waLink(tripMessage({ from: 'Amed', people: 2, luggage: 1 }))} data-wa data-trip-go><WaIcon />Book on WhatsApp</a>
+  </div>
+  <p class="trip-result" aria-live="polite" data-trip-result>Pick where you are going to see the price per car.</p>
+  <datalist id="trip-places">{places.map((p) => <option value={p} />)}</datalist>
+  <script type="application/json" data-rates set:html={JSON.stringify(rates)} />
+</form>

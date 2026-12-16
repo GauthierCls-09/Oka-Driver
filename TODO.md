@@ -18,7 +18,7 @@ Run `node scripts/list-todos.mjs` after a build to see the [TODO] notes that are
   - Then update the wording "No account, no payment on this website" and the FAQ "How do I pay?".
 
 ## 3. Answers needed from Oka
-- [ ] **Maximum number of passengers.** The car has 7 seats, the original brief said 4.
+- [ ] **Maximum number of passengers.** The car has 7 seats, the original brief said 4.  The search bar on the home page currently allows 1 to 7 guests (`src/scripts/booking.ts`, `limits`).
 - [ ] **Entrance fees for the other stops:** Berina, Lontar Museum, Maha Gangga, Ujung, Bebandem, incense workshop, snorkel spots. (Visible [TODO] on 4 tour pages.)
 - [ ] **Confirm the region grouping** of transfers (Tabanan under South, Batur under Central, Sidemen / Padang Bai under East).
 - [ ] **Activity prices.** All are "ask me" by design. Add numbers only if Oka wants them shown.

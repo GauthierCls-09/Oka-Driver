@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
 import WaButton from '../components/WaButton.astro';
-import PriceFinder from '../components/PriceFinder.astro';
+import TripSearch from '../components/TripSearch.astro';
 import TourCard from '../components/TourCard.astro';
 import Reviews from '../components/Reviews.astro';
 import BookingForm from '../components/BookingForm.astro';
@@ -25,13 +25,8 @@ const teaser = site.activityThemes.flatMap((t) => t.items).filter((a: any) => a.
       </div>
     </div>
   </section>
-  <nav class="quick-menu" aria-label="Quick menu"><div class="wrap"><ul>
-    <li><a href="/about/"><strong>About Oka</strong><span>My story</span></a></li>
-    <li><a href="/transfers/"><strong>Transfers</strong><span>Prices from Amed</span></a></li>
-    <li><a href="/east-bali-tours/"><strong>East Bali tours</strong><span>5 day tours</span></a></li>
-    <li><a href="/activities/"><strong>Activities</strong><span>Across Bali</span></a></li>
-    <li><a href="/contact/"><strong>FAQ &amp; contact</strong><span>Ask me anything</span></a></li>
-  </ul></div></nav>
+
+  <div class="wrap trip-pull" id="prices"><TripSearch /></div>
 
   <section class="coverage" aria-labelledby="cov-h">
     <div class="wrap">
@@ -41,11 +36,6 @@ const teaser = site.activityThemes.flatMap((t) => t.items).filter((a: any) => a.
     </div>
   </section>
 
-  <div class="wrap finder-pull only-lg"><PriceFinder id="hero" wide /></div>
-
-  <section class="only-sm" id="prices" aria-label="Transfer price finder" style="padding-block:2rem 0">
-    <div class="wrap"><PriceFinder id="home" /></div>
-  </section>
 
   <div class="trust"><div class="wrap"><ul aria-label="Why guests choose me">{site.trust.map((t) => <li>{t}</li>)}</ul></div></div>
 
