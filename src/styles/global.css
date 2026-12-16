@@ -367,3 +367,5 @@ body{padding-bottom:0!important}
   .trip-nums{gap:.5rem}
   .trip-go{align-self:stretch;padding-inline:1.8rem}
 }
+
+.coverage-line{margin:1.4rem 0 0;text-align:center;font:800 1.25rem var(--display);color:var(--ocean-deep)}
